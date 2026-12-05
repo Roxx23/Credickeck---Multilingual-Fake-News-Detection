@@ -1,91 +1,116 @@
-# backend/stance_ml.py
-import nltk
-from nltk.tokenize import sent_tokenize
+# backend/stance_ml.py  (v2)
+"""Stance of each retrieved fact-check towards the claim.
+
+Fixes relative to v1:
+  1. NLI input order. NLI models score (premise, hypothesis). v1 passed
+     (claim, evidence_sentence), i.e. asked whether the CLAIM implies the
+     evidence. v2 passes (evidence_sentence, claim).
+  2. Evidence text. v1 used `summary` = first 2 sentences of the investigation,
+     which usually just restate the claim ("A post claims X...") and so looked
+     like support. v2 uses the article's CONCLUSION (its last sentences), where
+     fact-checkers state the verdict.
+  3. Aggregation. v1 kept the single highest-confidence sentence, which is
+     almost always the one repeating the claim. v2 takes, per fact-check, the
+     max entailment and max contradiction probability over the conclusion
+     sentences and compares them.
+  4. Multilingual NLI model, so neither the claim nor the evidence needs to be
+     machine-translated (v1 translated both with Google Translate).
+"""
+import re
+
+import numpy as np
 from sentence_transformers import CrossEncoder
-import torch
-from backend.translate import translate_to_english
 
-# Download sentence tokenizer if missing
-try:
-    nltk.data.find("tokenizers/punkt")
-except:
-    nltk.download("punkt")
+from backend import config
 
-NLI_MODEL = "cross-encoder/nli-deberta-base"
 _nli = None
+_label_idx = None   # {"entailment": i, "neutral": j, "contradiction": k}
+
+_SENT_SPLIT = re.compile(r"(?<=[.!?।॥])\s+|\n+")
+_BOILERPLATE = re.compile(r"@|https?://|whatsapp|e-?mail|subscribe|follow us|tools used", re.I)
+
 
 def get_nli():
-    global _nli
+    global _nli, _label_idx
     if _nli is None:
-        _nli = CrossEncoder(NLI_MODEL)
+        _nli = CrossEncoder(config.NLI_MODEL, max_length=config.NLI_MAX_LENGTH)
+        id2label = {int(k): v.lower() for k, v in _nli.model.config.id2label.items()}
+        _label_idx = {}
+        for i, name in id2label.items():
+            for key in ("entailment", "neutral", "contradiction"):
+                if name.startswith(key[:5]):
+                    _label_idx[key] = i
+        if len(_label_idx) != 3:
+            raise RuntimeError(f"unexpected NLI labels: {id2label}")
     return _nli
 
-LABEL_MAP = {0: "contradict", 1: "neutral", 2: "support"}
+
+def conclusion_sentences(ev: dict, n: int = config.CONCLUSION_SENTENCES):
+    """Last n substantive sentences of the fact-check article (falls back to the summary)."""
+    text = ev.get("full_text") or ev.get("summary") or ""
+    sents = [s.strip() for s in _SENT_SPLIT.split(text) if s and s.strip()]
+    sents = [s for s in sents if len(s) >= 20 and not _BOILERPLATE.search(s)]
+    if not sents:
+        s = (ev.get("summary") or "").strip()
+        return [s] if s else []
+    return sents[-n:]
 
 
-def classify_sentence_level(claim: str, evidence_text: str):
-    """Split evidence into sentences and classify stance PER SENTENCE"""
+def _softmax(x):
+    x = np.asarray(x, dtype="float64")
+    x = x - x.max(axis=-1, keepdims=True)
+    e = np.exp(x)
+    return e / e.sum(axis=-1, keepdims=True)
+
+
+def nli_scores(claim: str, ev: dict):
+    """Max entailment / contradiction probability of the claim given each of the
+    fact-check's conclusion sentences (premise = evidence, hypothesis = claim)."""
+    sents = conclusion_sentences(ev)
+    if not sents:
+        return {"p_support": 0.0, "p_contradict": 0.0, "sent_support": "", "sent_contradict": ""}
     nli = get_nli()
-    evidence_text = translate_to_english(evidence_text)
-    sentences = sent_tokenize(evidence_text)
-
-    pairs = [(claim, s) for s in sentences]
-    probs = nli.predict(pairs, apply_softmax=True)
-
-    results = []
-    for s, p in zip(sentences, probs):
-        label_id = int(torch.argmax(torch.tensor(p)))
-        stance = LABEL_MAP[label_id]
-        conf = float(max(p)) * 100
-        results.append((s, stance, conf, p.tolist()))
-
-    # pick strongest stance sentence
-    best = max(results, key=lambda x: x[2])
-    return best   # (sentence, stance, conf, raw_probs)
+    probs = _softmax(np.atleast_2d(nli.predict([(s, claim) for s in sents])))
+    p_ent = probs[:, _label_idx["entailment"]]
+    p_con = probs[:, _label_idx["contradiction"]]
+    i_ent, i_con = int(p_ent.argmax()), int(p_con.argmax())
+    return {"p_support": float(p_ent[i_ent]), "p_contradict": float(p_con[i_con]),
+            "sent_support": sents[i_ent], "sent_contradict": sents[i_con]}
 
 
-def classify_stance_ml(claim: str, evidence_list):
-    """Apply sentence-level stance classification to each evidence item"""
+def decide_stance(p_support: float, p_contradict: float, threshold: float = config.STANCE_THRESHOLD):
+    """Pure decision rule (shared by the app and the evaluation)."""
+    if p_contradict >= p_support and p_contradict >= threshold:
+        return "contradict", p_contradict
+    if p_support > p_contradict and p_support >= threshold:
+        return "support", p_support
+    return "neutral", max(p_support, p_contradict)
 
-    out = []
-    for ev in evidence_list:
-        text = ev.get("summary") or ""
 
-        best_sentence, stance, conf, raw = classify_sentence_level(claim, text)
-
-        enriched = dict(ev)
-        enriched["best_sentence"] = best_sentence
-        enriched["stance"] = stance
-        enriched["stance_confidence"] = conf
-        enriched["nli_raw"] = raw
-
-        out.append(enriched)
-
+def apply_stance(ev: dict, scores: dict, threshold: float = config.STANCE_THRESHOLD) -> dict:
+    stance, conf = decide_stance(scores["p_support"], scores["p_contradict"], threshold)
+    best = scores["sent_support"] if stance == "support" else scores["sent_contradict"]
+    out = dict(ev)
+    out.update(scores, stance=stance, stance_confidence=float(conf) * 100, best_sentence=best)
     return out
 
 
-def aggregate_ml_verdict(evidences):
-    """Use aggregated stance to decide TRUE/FAKE/etc."""
+def classify_stance_ml(claim: str, evidence_list, threshold: float = config.STANCE_THRESHOLD):
+    return [apply_stance(ev, nli_scores(claim, ev), threshold) for ev in evidence_list]
 
+
+def aggregate_ml_verdict(evidences):
+    """Majority vote of the non-neutral stances.
+    v1 returned "USE_ML_MODEL" for low confidence, but no ML model was ever
+    wired in (the app just showed that string); v2 returns UNVERIFIED instead."""
     if not evidences:
         return "UNVERIFIED", 0.0
-
     support = [e for e in evidences if e["stance"] == "support"]
-    contradict = [e for e in evidences if e["stance"] == "contradict"]
-
-    # Compute best stance confidence
-    best_conf = max(e["stance_confidence"] for e in evidences)
-
-    # If too low → fallback to ML classifier pipeline
-    if best_conf < 60:
-        return "USE_ML_MODEL", best_conf
-
-    # Majority vote
-    if len(contradict) > len(support):
-        return "FAKE", best_conf
-    elif len(support) > len(contradict):
-        return "TRUE", best_conf
-    elif support and contradict:
-        return "MISLEADING", best_conf
-
-    return "UNVERIFIED", best_conf
+    contra = [e for e in evidences if e["stance"] == "contradict"]
+    if not support and not contra:
+        return "UNVERIFIED", max(e["stance_confidence"] for e in evidences)
+    if len(contra) > len(support):
+        return "FAKE", max(e["stance_confidence"] for e in contra)
+    if len(support) > len(contra):
+        return "TRUE", max(e["stance_confidence"] for e in support)
+    return "MISLEADING", max(e["stance_confidence"] for e in support + contra)

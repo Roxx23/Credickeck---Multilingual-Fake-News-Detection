@@ -85,8 +85,16 @@ if run_button:
                 st.markdown(f"## 🟩 TRUE — **{conf:.2f}%**")
             elif verdict == "FAKE":
                 st.markdown(f"## 🟥 FAKE — **{conf:.2f}%**")
+            elif verdict == "MISLEADING":
+                st.markdown(f"## 🟨 MISLEADING — **{conf:.2f}%**")
             else:
                 st.markdown(f"## 🟧 UNVERIFIED — **{conf:.2f}%**")
+
+            method = data.get("method")
+            if method == "matched_fact_check":
+                st.caption("Based on a matching claim that has already been fact-checked.")
+            elif method == "nli":
+                st.caption("Based on the stance of related fact-checks (no exact match found).")
 
             st.markdown("### 📝 Reasoning")
             st.write(reason)

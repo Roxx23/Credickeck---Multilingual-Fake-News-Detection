@@ -1,0 +1,157 @@
+{
+  "split": "test",
+  "n": 968,
+  "gold_counts": {
+    "FALSE": 732,
+    "TRUE": 7,
+    "MISLEADING": 229
+  },
+  "translator": {
+    "backend": "nllb",
+    "model": "facebook/nllb-200-distilled-600M",
+    "calls": 862,
+    "failures": 0
+  },
+  "v1_unseen": {
+    "n": 968,
+    "accuracy": 0.09297520661157024,
+    "macro_f1": 0.07899390838853633,
+    "coverage": 0.9989669421487604,
+    "per_class": {
+      "FALSE": {
+        "precision": 0.7105263157894737,
+        "recall": 0.11065573770491803,
+        "f1": 0.19148936170212766,
+        "support": 732
+      },
+      "MISLEADING": {
+        "precision": 0.5,
+        "recall": 0.017467248908296942,
+        "f1": 0.03375527426160337,
+        "support": 229
+      },
+      "TRUE": {
+        "precision": 0.005917159763313609,
+        "recall": 0.7142857142857143,
+        "f1": 0.011737089201877935,
+        "support": 7
+      }
+    },
+    "confusion": {
+      "FALSE": {
+        "TRUE": 646,
+        "FALSE": 81,
+        "MISLEADING": 4,
+        "ABSTAIN": 1
+      },
+      "MISLEADING": {
+        "FALSE": 31,
+        "TRUE": 194,
+        "MISLEADING": 4
+      },
+      "TRUE": {
+        "TRUE": 5,
+        "FALSE": 2
+      }
+    },
+    "accuracy_ci95": [
+      0.07541322314049587,
+      0.1115702479338843
+    ],
+    "macro_f1_ci95": [
+      0.06387325262092325,
+      0.0963827470303456
+    ],
+    "by_language": {
+      "bn": {
+        "n": 15,
+        "accuracy": 0.13333333333333333
+      },
+      "en": {
+        "n": 190,
+        "accuracy": 0.10526315789473684
+      },
+      "hi": {
+        "n": 746,
+        "accuracy": 0.08579088471849866
+      },
+      "id": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "ml": {
+        "n": 3,
+        "accuracy": 0.0
+      },
+      "mr": {
+        "n": 9,
+        "accuracy": 0.4444444444444444
+      },
+      "ta": {
+        "n": 2,
+        "accuracy": 0.0
+      },
+      "ur": {
+        "n": 1,
+        "accuracy": 0.0
+      }
+    }
+  },
+  "v1_raw_verdict_counts": {
+    "TRUE": 845,
+    "FAKE": 114,
+    "MISLEADING": 8,
+    "UNVERIFIED": 1
+  },
+  "v1_unseen_use_ml_model_as_tfidf": {
+    "n": 968,
+    "accuracy": 0.09297520661157024,
+    "macro_f1": 0.07899390838853633,
+    "coverage": 0.9989669421487604,
+    "per_class": {
+      "FALSE": {
+        "precision": 0.7105263157894737,
+        "recall": 0.11065573770491803,
+        "f1": 0.19148936170212766,
+        "support": 732
+      },
+      "MISLEADING": {
+        "precision": 0.5,
+        "recall": 0.017467248908296942,
+        "f1": 0.03375527426160337,
+        "support": 229
+      },
+      "TRUE": {
+        "precision": 0.005917159763313609,
+        "recall": 0.7142857142857143,
+        "f1": 0.011737089201877935,
+        "support": 7
+      }
+    },
+    "confusion": {
+      "FALSE": {
+        "TRUE": 646,
+        "FALSE": 81,
+        "MISLEADING": 4,
+        "ABSTAIN": 1
+      },
+      "MISLEADING": {
+        "FALSE": 31,
+        "TRUE": 194,
+        "MISLEADING": 4
+      },
+      "TRUE": {
+        "TRUE": 5,
+        "FALSE": 2
+      }
+    },
+    "accuracy_ci95": [
+      0.07541322314049587,
+      0.1115702479338843
+    ],
+    "macro_f1_ci95": [
+      0.06387325262092325,
+      0.0963827470303456
+    ]
+  }
+}

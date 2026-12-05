@@ -1,0 +1,166 @@
+{
+ "n": 968,
+ "v3_accuracy": 0.6962809917355371,
+ "A_rated_neighbours": {
+  "0": {
+   "n": 325,
+   "share": 0.3357438016528926,
+   "v3_accuracy": 0.6953846153846154
+  },
+  "1-2": {
+   "n": 502,
+   "share": 0.518595041322314,
+   "v3_accuracy": 0.6972111553784861
+  },
+  "3-5": {
+   "n": 141,
+   "share": 0.14566115702479338,
+   "v3_accuracy": 0.6950354609929078
+  }
+ },
+ "B_nearest_rated_neighbour": {
+  "neighbour rating != gold": {
+   "n": 176,
+   "share": 0.18181818181818182,
+   "v3_accuracy": 0.10227272727272728
+  },
+  "neighbour rating = gold": {
+   "n": 467,
+   "share": 0.4824380165289256,
+   "v3_accuracy": 0.9207708779443254
+  },
+  "no rated neighbour": {
+   "n": 325,
+   "share": 0.3357438016528926,
+   "v3_accuracy": 0.6953846153846154
+  }
+ },
+ "C_top_hit_same_language": {
+  "False": {
+   "n": 295,
+   "share": 0.3047520661157025,
+   "v3_accuracy": 0.7220338983050848
+  },
+  "True": {
+   "n": 673,
+   "share": 0.6952479338842975,
+   "v3_accuracy": 0.6849925705794948
+  }
+ },
+ "C_by_claim_language": {
+  "bn": {
+   "n": 15,
+   "top_same_lang_share": 0.4
+  },
+  "en": {
+   "n": 190,
+   "top_same_lang_share": 0.7263157894736842
+  },
+  "hi": {
+   "n": 746,
+   "top_same_lang_share": 0.6943699731903485
+  },
+  "mr": {
+   "n": 9,
+   "top_same_lang_share": 0.7777777777777778
+  }
+ },
+ "D_top_score_quartile": {
+  "(0.84, 0.9]": {
+   "n": 242,
+   "share": 0.25,
+   "v3_accuracy": 0.5
+  },
+  "(0.9, 0.916]": {
+   "n": 242,
+   "share": 0.25,
+   "v3_accuracy": 0.7272727272727273
+  },
+  "(0.916, 0.93]": {
+   "n": 242,
+   "share": 0.25,
+   "v3_accuracy": 0.756198347107438
+  },
+  "(0.93, 0.985]": {
+   "n": 242,
+   "share": 0.25,
+   "v3_accuracy": 0.8016528925619835
+  }
+ },
+ "E_error_cells": {
+  "FALSE->MISLEADING": 145,
+  "MISLEADING->FALSE": 106,
+  "FALSE->TRUE": 28,
+  "MISLEADING->TRUE": 10,
+  "TRUE->FALSE": 3,
+  "TRUE->MISLEADING": 2
+ },
+ "examples_largest_error_cell": [
+  {
+   "row_id": 9801,
+   "lang": "hi",
+   "gold": "FALSE",
+   "pred": "MISLEADING",
+   "n_rated": 2,
+   "nn_rating": "FALSE",
+   "top_score": 0.9075943231582642,
+   "query": "एक रैली की वीडियो क्लिप सोशल मीडिया पर इन दिनों काफ़ी वायरल है | दावा किया जा रहा है की कश्मीर से अनुच्छेद 370 एवं 35 A हट जाने के बाद सिंध प्रान्त में लोग पाकिस",
+   "top_claim": "“पाक से अपनी ज़मीन को आज़ाद कराने के लिए सैकड़ों कश्मीरियों ने कल पाक अधिकृत कश्मीर में सड़क पर प्रदर्शन किया। एक कश्मीरी ने इस वीडियो को पूरी दुनिया में फैलाने"
+  },
+  {
+   "row_id": 19140,
+   "lang": "en",
+   "gold": "FALSE",
+   "pred": "MISLEADING",
+   "n_rated": 0,
+   "nn_rating": null,
+   "top_score": 0.9336932301521301,
+   "query": "A Facebook user named Angira Satish Yashmit shared a post on a page named ‘Senior Citizens Family’ on 13 June 2019. The post has a photograph of two 500 Rupees ",
+   "top_claim": "CLAIM In viral post’s description reads: “Beware of Rs 500 currency note…. Pls do not accept Rs.500 currency note if the green strip is close to Gandhi ji becau"
+  },
+  {
+   "row_id": 22121,
+   "lang": "hi",
+   "gold": "FALSE",
+   "pred": "MISLEADING",
+   "n_rated": 3,
+   "nn_rating": "MISLEADING",
+   "top_score": 0.8836861848831177,
+   "query": "Claim दुनिया की सबसे ऊंची मूर्ति वाले हमारे देश का स्कूल। जब पढ़ेगा इंडिया, तभी तो बढ़ेगा इंडिया।",
+   "top_claim": "Claim- सिर में गोली लगी है,फिर भी मुँह पर मुस्कान है। ऐसी है हमारी इंडियन आर्मी।।"
+  },
+  {
+   "row_id": 22161,
+   "lang": "en",
+   "gold": "FALSE",
+   "pred": "MISLEADING",
+   "n_rated": 5,
+   "nn_rating": "MISLEADING",
+   "top_score": 0.8968167304992676,
+   "query": "Claim : इन सत्ताओं के बिना यह दुनिया एक बेहतर जगह है। The world is a better place without these guys in power. pic.twitter.com/gDoXQu9vO5 — Paul Gosar (@DrPaulG",
+   "top_claim": "Claim : अगर अभी भी जिस किसी का खून नहीं खौला होगा ना, तो उसका खून-खून नहीं बल्कि पानी है। अब भी जिसका खून ना खौला खून नहीं वो पानी हैं pic.twitter.com/2vdhDxpXw"
+  },
+  {
+   "row_id": 22316,
+   "lang": "hi",
+   "gold": "FALSE",
+   "pred": "MISLEADING",
+   "n_rated": 1,
+   "nn_rating": "MISLEADING",
+   "top_score": 0.9534545540809631,
+   "query": "Claim- अंबानी परिवार ने राम मंदिर निर्माण के लिए 500 करोड़ रुपए दिए। इसे कहते हैं श्रद्धा.. अंबानी परिवार ने दिया राम मंदिर निर्माण हेतु 500 करोड़ रुपए !! जय श्",
+   "top_claim": "An image of Yogi Adityanath and Mukesh Ambani is doing the rounds with a claim that the Ambani family is donating ₹500 crores towards the construction of the Ra"
+  },
+  {
+   "row_id": 22343,
+   "lang": "en",
+   "gold": "FALSE",
+   "pred": "MISLEADING",
+   "n_rated": 0,
+   "nn_rating": null,
+   "top_score": 0.9193979501724243,
+   "query": "Claim: पिछले साल 14 फरवरी को हुए पुलवामा हमले पर भारतीय सेना के लिए आज दुख का दिन है , जबकि आज पुलवामा हमले का एक वीडियो सोशल मीडिया पर वायरल हुआ है। . @AltNews",
+   "top_claim": "January 14, 2020 marks one year since the Pulwama terror attack took place. Over 40 CRPF personnel were martyred in the attack. Several people have shared a CCT"
+  }
+ ]
+}

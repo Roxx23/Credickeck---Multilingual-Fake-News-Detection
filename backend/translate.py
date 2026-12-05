@@ -67,6 +67,22 @@ def translate_to_english(text: str) -> str:
 
 
 # ----------------------------
+# Translate ANY → TARGET LANG (v2: evidence is no longer English-only, so the
+# source language is auto-detected; used only for displaying results)
+# ----------------------------
+def translate_to_lang(text: str, target_lang: str = "en") -> str:
+    try:
+        if not text or not text.strip():
+            return text
+        target = safe_lang(target_lang)
+        if safe_lang(detect_lang(text)) == target:
+            return text
+        return GoogleTranslator(source="auto", target=target).translate(text[:4900]) or text
+    except Exception:
+        return text  # fallback: show the original text
+
+
+# ----------------------------
 # Translate English → TARGET LANG
 # ----------------------------
 def translate_from_english(text: str, target_lang: str = "en") -> str:

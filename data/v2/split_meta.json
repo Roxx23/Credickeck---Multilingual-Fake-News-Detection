@@ -1,0 +1,48 @@
+{
+  "seed": 2026,
+  "dev_frac": 0.3,
+  "n_rows": 22469,
+  "n_groups": 21990,
+  "split_counts": {
+    "test": 15729,
+    "dev": 6740
+  },
+  "label_v2_counts": {
+    "dev": {
+      "UNLABELLED": 6308,
+      "FALSE": 321,
+      "TRUE": 1,
+      "MISLEADING": 110
+    },
+    "test": {
+      "UNLABELLED": 14755,
+      "FALSE": 734,
+      "TRUE": 8,
+      "MISLEADING": 229,
+      "SATIRE": 3
+    }
+  },
+  "label_source_counts": {
+    "result_field": 623,
+    "boom_fact_check": 737,
+    "rating_field": 1,
+    "categorise": 45
+  },
+  "unmapped_raw_ratings": {
+    "dr": 2,
+    "entertainer": 2,
+    "mixture": 1,
+    "snopes": 1,
+    "trump falsely": 1,
+    "rs": 1,
+    "experts dismiss": 1,
+    "the claim is false": 1,
+    "post": 1,
+    "unknown": 1,
+    "bill gates and dr": 1,
+    "is dr": 1,
+    "social media raps a flawed tune": 1,
+    "chill": 1,
+    "amit shah is wrong": 1
+  }
+}

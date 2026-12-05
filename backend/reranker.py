@@ -1,45 +1,35 @@
-# backend/reranker.py
-from sentence_transformers import CrossEncoder
-from typing import List, Dict
-import os
+# backend/reranker.py  (v2)
+"""Optional re-ranking with a MULTILINGUAL cross-encoder.
 
-# Use a lightweight cross-encoder for reranking (good balance of speed & quality)
-CROSS_ENCODER_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
+v1 used cross-encoder/ms-marco-MiniLM-L-6-v2 (English question->passage model)
+on translated queries vs. mostly non-English summaries; it lowered top-1
+accuracy from 79.7% to 42.8% in the v1 evaluation. v2 compares the query with
+each candidate's fact-checked CLAIM using an mMARCO multilingual cross-encoder.
+Whether it is used at all (config.USE_RERANKER) is decided on the dev split.
+"""
+from typing import Dict, List
+
+from sentence_transformers import CrossEncoder
+
+from backend import config
 
 _ce = None
+
 
 def _get_ce():
     global _ce
     if _ce is None:
-        _ce = CrossEncoder(CROSS_ENCODER_MODEL)
+        _ce = CrossEncoder(config.RERANKER, max_length=512)
     return _ce
 
 
-def rerank_with_cross_encoder(query: str, candidates: List[Dict], top_n: int = 3) -> List[Dict]:
-    """
-    candidates: list of dicts returned by retrieve_top_facts (score, claim, summary, ...)
-    returns: same structure but reranked by cross-encoder score (descending)
-    """
-    ce = _get_ce()
-
-    texts = []
-    for c in candidates:
-        # use summary or full_text snippet as candidate text
-        text = c.get("summary") or c.get("full_text") or c.get("claim") or ""
-        texts.append(text[:1024])  # limit length
-
-    # compute scores
-    inputs = [[query, t] for t in texts]
-    rerank_scores = ce.predict(inputs)  # higher = better
-
-    for c, s in zip(candidates, rerank_scores):
+def rerank_with_cross_encoder(query: str, candidates: List[Dict], top_n: int = config.RERANK_N) -> List[Dict]:
+    if not candidates:
+        return []
+    texts = [(c.get("claim") or c.get("summary") or "")[:1024] for c in candidates]
+    scores = _get_ce().predict([[query, t] for t in texts])
+    for c, s in zip(candidates, scores):
         c["_rerank_score"] = float(s)
-
-    # sort descending by rerank score then by original sim
-    candidates_sorted = sorted(
-        candidates,
-        key=lambda x: (x.get("_rerank_score", 0.0), x.get("score", 0.0)),
-        reverse=True
-    )
-
-    return candidates_sorted[:top_n]
+    # ties broken by retrieval similarity (v1 sorted ties by L2 distance descending, i.e. worst first)
+    ranked = sorted(candidates, key=lambda x: (x["_rerank_score"], x.get("score", 0.0)), reverse=True)
+    return ranked[:top_n]

@@ -1,0 +1,101 @@
+{
+  "cv_table": [
+    {
+      "name": "v2_rule",
+      "cv_macro_f1": 0.2399867969133324,
+      "cv_accuracy": 0.3318467852257182
+    },
+    {
+      "name": "nn_threshold_0.7",
+      "cv_macro_f1": 0.40066713632237416,
+      "cv_accuracy": 0.5912448700410395
+    },
+    {
+      "name": "nn_threshold_0.75",
+      "cv_macro_f1": 0.40066713632237416,
+      "cv_accuracy": 0.5912448700410395
+    },
+    {
+      "name": "nn_threshold_0.8",
+      "cv_macro_f1": 0.40066713632237416,
+      "cv_accuracy": 0.5912448700410395
+    },
+    {
+      "name": "nn_threshold_0.85",
+      "cv_macro_f1": 0.401094291166005,
+      "cv_accuracy": 0.5912448700410395
+    },
+    {
+      "name": "lr_C0.1_none",
+      "cv_macro_f1": 0.4072128775746293,
+      "cv_accuracy": 0.7523939808481532
+    },
+    {
+      "name": "lr_C0.1_balanced",
+      "cv_macro_f1": 0.41016426559709734,
+      "cv_accuracy": 0.6728864569083448
+    },
+    {
+      "name": "lr_C1.0_none",
+      "cv_macro_f1": 0.403932970510443,
+      "cv_accuracy": 0.7523939808481532
+    },
+    {
+      "name": "lr_C1.0_balanced",
+      "cv_macro_f1": 0.42975979492039074,
+      "cv_accuracy": 0.7056361149110806
+    },
+    {
+      "name": "lr_C10.0_none",
+      "cv_macro_f1": 0.40659071935573043,
+      "cv_accuracy": 0.7570725034199726
+    },
+    {
+      "name": "lr_C10.0_balanced",
+      "cv_macro_f1": 0.42901319672342514,
+      "cv_accuracy": 0.7125854993160055
+    }
+  ],
+  "selected": "lr_C1.0_balanced",
+  "dev_refit_in_sample": {
+    "n": 428,
+    "accuracy": 0.7009345794392523,
+    "macro_f1": 0.46653805917863966,
+    "coverage": 1.0,
+    "per_class": {
+      "FALSE": {
+        "precision": 0.8271186440677966,
+        "recall": 0.7697160883280757,
+        "f1": 0.7973856209150326,
+        "support": 317
+      },
+      "MISLEADING": {
+        "precision": 0.4700854700854701,
+        "recall": 0.5,
+        "f1": 0.4845814977973568,
+        "support": 110
+      },
+      "TRUE": {
+        "precision": 0.0625,
+        "recall": 1.0,
+        "f1": 0.11764705882352941,
+        "support": 1
+      }
+    },
+    "confusion": {
+      "FALSE": {
+        "TRUE": 11,
+        "MISLEADING": 62,
+        "FALSE": 244
+      },
+      "MISLEADING": {
+        "FALSE": 51,
+        "MISLEADING": 55,
+        "TRUE": 4
+      },
+      "TRUE": {
+        "TRUE": 1
+      }
+    }
+  }
+}

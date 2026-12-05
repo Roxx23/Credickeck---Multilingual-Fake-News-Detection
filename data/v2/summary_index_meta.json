@@ -1,0 +1,11 @@
+{
+  "model": "intfloat/multilingual-e5-base",
+  "prefix": "query: ",
+  "max_seq_length": 128,
+  "text": "summary (claim if summary <= 10 chars)",
+  "normalized": true,
+  "metric": "inner_product",
+  "n": 22469,
+  "dim": 768,
+  "parquet_sha256": "24d33a15d7f5834643097f10f6d559a0312baea881d3ec669d14777b92b37e72"
+}

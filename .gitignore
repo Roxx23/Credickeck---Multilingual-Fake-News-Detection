@@ -28,3 +28,13 @@ tmp_*
 models/
 huggingface/
 cache/
+# Third-party datasets: download them as described in README.md
+data/v2/xfact/
+data/v2/kazemi/
+
+# Regenerable caches and smoke-test outputs
+eval_v2/**/evidence_cache.json
+eval_results_smoke/
+
+# Paper drafts (not public until co-authors approve)
+paper/

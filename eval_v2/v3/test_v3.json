@@ -1,0 +1,97 @@
+{
+  "model": "lr_C1.0_balanced",
+  "n": 968,
+  "gold_counts": {
+    "FALSE": 732,
+    "TRUE": 7,
+    "MISLEADING": 229
+  },
+  "v3_unseen": {
+    "n": 968,
+    "accuracy": 0.6962809917355371,
+    "macro_f1": 0.448615166903902,
+    "coverage": 1.0,
+    "per_class": {
+      "FALSE": {
+        "precision": 0.8368263473053892,
+        "recall": 0.7636612021857924,
+        "f1": 0.7985714285714286,
+        "support": 732
+      },
+      "MISLEADING": {
+        "precision": 0.4346153846153846,
+        "recall": 0.49344978165938863,
+        "f1": 0.4621676891615542,
+        "support": 229
+      },
+      "TRUE": {
+        "precision": 0.05,
+        "recall": 0.2857142857142857,
+        "f1": 0.0851063829787234,
+        "support": 7
+      }
+    },
+    "confusion": {
+      "FALSE": {
+        "TRUE": 28,
+        "FALSE": 559,
+        "MISLEADING": 145
+      },
+      "MISLEADING": {
+        "MISLEADING": 113,
+        "TRUE": 10,
+        "FALSE": 106
+      },
+      "TRUE": {
+        "MISLEADING": 2,
+        "TRUE": 2,
+        "FALSE": 3
+      }
+    },
+    "accuracy_ci95": [
+      0.6683884297520661,
+      0.7252066115702479
+    ],
+    "macro_f1_ci95": [
+      0.4093205091764751,
+      0.4933304067736669
+    ],
+    "method_counts": {
+      "v3_model": 968
+    },
+    "by_language": {
+      "bn": {
+        "n": 15,
+        "accuracy": 0.5333333333333333
+      },
+      "en": {
+        "n": 190,
+        "accuracy": 0.5578947368421052
+      },
+      "hi": {
+        "n": 746,
+        "accuracy": 0.7386058981233244
+      },
+      "id": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "ml": {
+        "n": 3,
+        "accuracy": 0.3333333333333333
+      },
+      "mr": {
+        "n": 9,
+        "accuracy": 0.4444444444444444
+      },
+      "ta": {
+        "n": 2,
+        "accuracy": 1.0
+      },
+      "ur": {
+        "n": 1,
+        "accuracy": 0.0
+      }
+    }
+  }
+}

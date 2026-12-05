@@ -1,0 +1,12 @@
+{
+  "model": "intfloat/multilingual-e5-base",
+  "model_commit": "d128750597153bb5987e10b1c3493a34e5a4502a",
+  "prefix": "query: ",
+  "max_seq_length": 256,
+  "text": "claim (summary if claim <= 10 chars)",
+  "normalized": true,
+  "metric": "inner_product",
+  "n": 22469,
+  "dim": 768,
+  "parquet_sha256": "24d33a15d7f5834643097f10f6d559a0312baea881d3ec669d14777b92b37e72"
+}

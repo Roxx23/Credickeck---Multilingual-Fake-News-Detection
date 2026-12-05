@@ -1,0 +1,17 @@
+{
+  "n": 50,
+  "mean_s": 5.800404677999613,
+  "median_s": 5.757796450001479,
+  "p90_s": 7.356104139996751,
+  "max_s": 11.41526020001038,
+  "method_counts": {
+    "v3_model": 50
+  },
+  "config": {
+    "verdict_model": "v3",
+    "use_reranker": true,
+    "match_threshold": 0.88,
+    "stance_threshold": 0.5
+  },
+  "note": "CPU only, this machine; excludes Google Translate display step"
+}

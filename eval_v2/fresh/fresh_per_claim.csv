@@ -1,0 +1,503 @@
+﻿fresh_id,lang,publisher,gold,pred_v2,method_v2,pred_v3,method_v3,top_score,query,tfidf,majority
+0,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8691890239715576,सपा प्रमुख अखिलेश यादव ने शराब के नशे में पत्रकारों से बात की।,FALSE,FALSE
+1,hi,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8550662398338318,संघ प्रमुख मोहन भागवत ने हिंदुस्तान को हिंदू राष्ट्र कहने वालों को मेंटल अस्पताल भेजने को कहा।,FALSE,FALSE
+2,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8866839408874512,असम में अतिक्रमण के खिलाफ हुई कार्रवाई का वीडियो।,MISLEADING,FALSE
+3,hi,vishvas,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8772127032279968,तस्‍वीर में लाल घेरे में दिखाई दे रहे राष्‍ट्रपत‍ि के बॉडीगार्ड सौरभ तोमर को गोली मारी गई।,FALSE,FALSE
+4,hi,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.860643744468689,"तेलंगाना में लोगों ने अमित शाह का विरोध किया, जिस कारण उन्हें वहां से जाना पड़ा।",FALSE,FALSE
+5,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8569415807723999,इजरायल में मुस्लिम सरकार बनते ही संसद पर फिलिस्तीन का झंडा फहराया गया।,FALSE,FALSE
+6,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8672620058059692,पटाखों की आवाज से सहमे बंदर,MISLEADING,FALSE
+7,hi,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8524942398071289,नोएडा में 21वीं मंजिल पर AC फटने से कई फ्लैट्स में लगी आग।,MISLEADING,FALSE
+8,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8720486164093018,जापान से भारत आई बुलेट ट्रेन के इंजन का वीडियो।,FALSE,FALSE
+9,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8652808666229248,त्रिपुरा में BSF जवानों पर हमले के बाद हुई गिरफ्तारी का वीडियो।,FALSE,FALSE
+10,hi,vishvas,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8646658658981323,त्रिपुरा में हमले के बाद लाठीचार्ज करते बीएसएफ के जवान।,FALSE,FALSE
+11,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8534421920776367,"गृह मंत्री अमित शाह ने कहा- BJP को जो वोट देगा, केवल वही भारत का नागरिक है।",MISLEADING,FALSE
+12,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8651784658432007,इजरायल में चुनाव के बाद संसद में सांसदों ने नमाज अदा की।,MISLEADING,FALSE
+13,hi,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8490461111068726,राजनाथ सिंह ने कहा कि भारत-चीन टकराव कोई बड़ा मुद्दा नहीं है और सैनिक बगावत कर रहे हैं।,FALSE,FALSE
+14,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.876494824886322,बिहार में सरेआम महिला का हुआ अपहरण।,MISLEADING,FALSE
+15,hi,vishvas,MISLEADING,MISLEADING,matched_fact_check,MISLEADING,v3_model,0.9059804677963257,दिल्ली में पुलिस मुख्यालय के बाहर प्रदर्शन करते पुलिसकर्मियों का वीडियो।,FALSE,FALSE
+16,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8625332117080688,"द‍िल्‍ली के रामलीला मैदान में वोट बचाओ, देश बचाओ रैली की तस्‍वीरें।",MISLEADING,FALSE
+17,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8586504459381104,रिटायर्ड लेफ्टिनेंट जनरल मनोज कुमार ने पहले ही अरुणाचल प्रदेश को लेकर चेतावनी दी थी।,FALSE,FALSE
+18,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8463903665542603,दीपावली से पहले 5 तारीख को सैलरी भुगतान का सुप्रीम कोर्ट का आदेश।,MISLEADING,FALSE
+19,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8670823574066162,बेंजामिन नेतन्याहू पर हुए हमले का वीडियो।,FALSE,FALSE
+20,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8458659648895264,अरुणाचल प्रदेश में घुसे चीन के सैनिकों की स्थानीय लोगों से झड़प हुई।,FALSE,FALSE
+21,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8667992353439331,भारतीय सैनिकों ने अरुणाचल में घुसपैठ कर रहे चीन के सैनिक को पकड़कर पीटा।,FALSE,FALSE
+22,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.849578320980072,लेफ्टिनेंट जनरल गिरीश कालिया ने कहा कि अरुणाचल के कुछ हिस्सों पर चीन का नियंत्रण है।,FALSE,FALSE
+23,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8434262871742249,फ्रांस में उपद्रवियों को काबू करने के लिए पुलिसकर्मी सुअर के साथ आए नजर।,FALSE,FALSE
+24,hi,vishvas,FALSE,MISLEADING,nli,FALSE,v3_model,0.8675581216812134,जेफरी एपस्टीन के साथ सोन‍िया गांधी।,FALSE,FALSE
+25,hi,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8710910677909851,केरल के कन्नूर में RSS के पथसंचलन की तस्‍वीर।,MISLEADING,FALSE
+26,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8614195585250854,राहुल गांधी से मिले नीतीश कुमार और कहा कि हम सब एकसाथ मिलकर चलेंगे।,MISLEADING,FALSE
+27,hi,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8540862798690796,कांग्रेस सांसद राहुल गांधी ने हाल ही में बेगूसराय में निकाली पदयात्रा।,FALSE,FALSE
+28,hi,vishvas,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8792392015457153,उत्तराखंड के पिथौरागढ़ में ओवरलोड ट्रक गुजरते ही भरभराकर ढह गया पुल।,FALSE,FALSE
+29,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.878368616104126,यूपी में वोट देने की अपील करने आए भाजपा नेता को लोगों ने खदेड़ दिया।,FALSE,FALSE
+30,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8539190292358398,जेल से रिहा होने के बाद सीजेपी संस्थापक अभिजीत दीपके के भावुक होने का वीडियो।,FALSE,FALSE
+31,hi,vishvas,FALSE,MISLEADING,nli,FALSE,v3_model,0.8627861142158508,बगावत पर उतारू रवि शंकर प्रसाद।,FALSE,FALSE
+32,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.874701738357544,सीजेपी प्रवक्ता आशुतोष रांका की पिटाई का वीडियो।,FALSE,FALSE
+33,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8495773673057556,गरबा खेलती महिलाओं के वीडियो।,FALSE,FALSE
+34,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8804294466972351,अंबाला नेशनल हाईवे पर पुलिस ने प्रदर्शनकारियों पर आंसू गैस के गोले दागे।,FALSE,FALSE
+35,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.872656524181366,शिवराज सिंह चौहान ने बीजेपी नेताओं को बताया सिरफिरा।,MISLEADING,FALSE
+36,hi,vishvas,MISLEADING,MISLEADING,nli,MISLEADING,v3_model,0.8660290241241455,द‍िल्‍ली में त‍िरंगा यात्रा का वीड‍ियो।,FALSE,FALSE
+37,hi,vishvas,MISLEADING,FALSE,matched_fact_check,FALSE,v3_model,0.8802745342254639,पीएम मोदी ने कहा कि कांग्रेस के बेलगाम नेता देश तबाह करने पर तुले हैं।,MISLEADING,FALSE
+38,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.869856595993042,सनी देओल ने कहा क‍ि अच्छा हुआ उन्‍होंने भाजपा छोड़ दी नहीं तो वह भी दिमागी नक्सल बन जाते।,MISLEADING,FALSE
+39,hi,vishvas,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8595250844955444,भाजपा विधायक ने जनता के सामने उठक-बैठक लगाई।,MISLEADING,FALSE
+40,hi,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8549283146858215,एक साल तक प्रदर्शन नहीं करने के वादे के साथ साइन किया हुआ अभिजीत दीपके का जमानत बॉन्ड।,FALSE,FALSE
+41,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8793573379516602,राहुल गांधी और नेहा की आपत्‍त‍िजनक तस्‍वीर।,FALSE,FALSE
+42,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.894662618637085,द‍िल्‍ली में व‍िरोध प्रदर्शन के बीच भारतीय सेना ने युवक को जमीन पर ग‍िरा कर पीटा।,FALSE,FALSE
+43,hi,vishvas,FALSE,MISLEADING,nli,MISLEADING,v3_model,0.8619948029518127,राजीव चौक मेट्रो स्टेशन पर प्रदर्शनकारियों ने सीईसी के खिलाफ किया प्रोटेस्ट।,FALSE,FALSE
+44,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8533247113227844,CEC ज्ञानेश कुमार के इस्तीफे की मांग करते हुए पार्लियामेंट के सामने लोगों ने किया प्रदर्शन।,FALSE,FALSE
+45,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.856981098651886,CEC के खिलाफ प्रदर्शन के समर्थन में जंतर-मंतर पहुंचे सांसद चंद्रशेखर आजाद।,MISLEADING,FALSE
+46,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8808220624923706,CJP के प्रदर्शन को बदनाम करने के लिए दिल्ली की सड़कों पर फैलाया जा रहा कचरा।,FALSE,FALSE
+47,hi,vishvas,MISLEADING,FALSE,nli,FALSE,v3_model,0.8680295348167419,दिल्ली रेलवे स्टेशन पर प्रदर्शनकार‍ियों की भारी भीड़।,MISLEADING,FALSE
+48,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8780728578567505,जंतर-मंतर पर प्रदर्शन के दौरान बस रोक रही युवती का वीडियो।,FALSE,FALSE
+49,hi,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8585087060928345,प्रदर्शन का विरोध करने के लिए हिंदू संगठनों के कार्यकर्ता निकल चुके हैं।,FALSE,FALSE
+50,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8515381813049316,बॉलीवुड अभिनेता नाना पाटेकर के अंतिम पलों के वीडियो।,FALSE,FALSE
+51,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8697896003723145,दिल्ली के सीमापुरी में इमारत गिरने का सीसीटीवी फुटेज।,MISLEADING,FALSE
+52,hi,vishvas,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.856150209903717,स्मृति ईरानी मदीना के दौरे पर हैं,MISLEADING,FALSE
+53,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8612701892852783,संजय दत्त ने सेना के भगवाकरण और कश्मीर पर द‍िया विवादास्पद बयान।,FALSE,FALSE
+54,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8743003606796265,‘कॉकरोच जनता पार्टी’ के मुंबई में हुए प्रदर्शन में आए जनसैलाब का वीडियो।,FALSE,FALSE
+55,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8746649026870728,प्रदर्शन के दौरान गाने पर ताली बजाती दिखीं प्रियंका गांधी वाड्रा।,FALSE,FALSE
+56,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8873242139816284,मुख्य चुनाव आयुक्त ज्ञानेश कुमार के खिलाफ हो रहे प्रदर्शन में घायल हुए पुलिसकर्मियों का वीडियो।,FALSE,FALSE
+57,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8758820295333862,जंतर-मंतर पर चल रहे प्रोटेस्ट में डांस करते प्रदर्शनकारियों के वीडियो।,FALSE,FALSE
+58,hi,vishvas,FALSE,FALSE,matched_fact_check,FALSE,v3_model,0.8818286657333374,मुंबई में मुख्य चुनाव आयुक्त ज्ञानेश कुमार के खिलाफ प्रदर्शन के दौरान अभिजीत दीपके को एक युवक ने मारा थप्पड़।,FALSE,FALSE
+59,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.862209677696228,मुख्य चुनाव आयुक्त ज्ञानेश कुमार के इस्तीफे की मांग को लेकर हुए प्रदर्शन का वीडियो।,FALSE,FALSE
+60,hi,vishvas,MISLEADING,FALSE,matched_fact_check,FALSE,v3_model,0.8967559933662415,यह वीडियो मुंबई में ज्ञानेश कुमार के खिलाफ हुए प्रदर्शन का है।,FALSE,FALSE
+61,hi,vishvas,FALSE,FALSE,matched_fact_check,FALSE,v3_model,0.8947283029556274,राहुल गांधी ने देश को तोड़ने के लिए अमेर‍िका और चीन से पैसा लि‍या।,MISLEADING,FALSE
+62,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8479206562042236,सेना प्रमुख धीरज सेठ मेजर की पत्नी सुप्रीत सपरा के साथ डांस करते हुए।,FALSE,FALSE
+63,hi,vishvas,MISLEADING,MISLEADING,nli,FALSE,v3_model,0.8971197605133057,एक मुस्लिम पुलिसकर्मी ने तमिलनाडु में साधु को थप्पड़ मारा।,MISLEADING,FALSE
+64,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8786874413490295,मंद‍िर में नाबा‍ल‍िग लड़की के साथ छेड़खानी करने पर पुजारी की प‍िटाई।,FALSE,FALSE
+65,hi,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8515777587890625,राजस्थान के जयपुर में भारी बारिश से हुआ जलभराव।,FALSE,FALSE
+66,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8567843437194824,सादगी से रहने वाले पिता से मिलने पहुंचीं वित्त मंत्री निर्मला सीतारमण।,MISLEADING,FALSE
+67,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8457837700843811,साहिल की मौत मामले में प्रो. डूला के समर्थन में आईं टॉपर प्रिया शर्मा।,FALSE,FALSE
+68,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8723177909851074,अखिलेश यादव के साथ जमुई केस के आरोपी नंदन यादव की तस्वीर।,FALSE,FALSE
+69,hi,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8384925723075867,चुनाव आयोग के खिलाफ की गई राहुल गांधी की प्रेस कॉन्फ्रेंस को शोरूम में सभी टीवी पर दिखाया गया।,FALSE,FALSE
+70,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8708711862564087,पश्चिम बंगाल के कोलकाता में एयरपोर्ट पर बनी मस्जिद को लोगों ने तोड़ा।,FALSE,FALSE
+71,hi,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8510016202926636,जमुई मामले में पुलिस ने दो और आरोपियों का एनकाउंटर किया है।,FALSE,FALSE
+72,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8670300245285034,राम मंदिर के अंदर दलित महिला के साथ बलात्कार।,FALSE,FALSE
+73,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8513879776000977,सऊदी अरब में बलजिंदर सिंह को मौत की सजा मिलने पर शाह रुख खान उनके समर्थन में उतरे।,FALSE,FALSE
+74,hi,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8465715050697327,"कर्नाटक सरकार ने नदी प्रदूषित होने से बचाने के लिए विसर्जन पर रोक लगाई, लेकिन लोगों ने जालियां तोड़ दीं।",FALSE,FALSE
+75,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8672160506248474,दिवंगत एक्टर सुशांत सिंह राजपूत के मर्डर की तस्वीर।,MISLEADING,FALSE
+76,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8478045463562012,स्पेन में भगवान गणेश की मूर्ति को चर्च के अंदर लाया गया।,FALSE,FALSE
+77,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8780379295349121,इंदौर में राहुल गांधी के ‘छात्रों की गूंज’ कार्यक्रम में उमड़े जनसैलाब का वीडियो।,FALSE,FALSE
+78,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8480575084686279,AI से फोटो बनवाने के ट्रेंड की वजह से 45 साल बाद पकड़ी गई महिला चोर।,FALSE,FALSE
+79,hi,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.856879711151123,स्कूल में पटना शिक्षक निर्वाचन क्षेत्र के उम्मीदवार के सामने मेज पर दिखे शराब के गिलास।,FALSE,FALSE
+80,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8515018224716187,हाथी के बच्चे का पैर रेलवे ट्रैक में फंसा।,MISLEADING,FALSE
+81,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8571052551269531,हरिद्वार में बिकनी पहनकर गंगा स्नान करती महिला।,FALSE,FALSE
+82,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8958487510681152,यह वीडियो भारत का है और वहां एक मुस्लिम व्यक्ति पर हमला किया गया है।,FALSE,FALSE
+83,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8530597686767578,पीएम मोदी ने ईरानी राष्ट्रपति के पैर छुए।,MISLEADING,FALSE
+84,hi,vishvas,FALSE,MISLEADING,nli,FALSE,v3_model,0.8580036163330078,ब्र‍िक्‍स के आयोजन के वक्‍त द‍िल्‍ली पुल‍िस ने प्रदर्शनकार‍ियों को पीटा,FALSE,FALSE
+85,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8637095093727112,राहुल गांधी के यूपी कार्यक्रम में उमड़ा जनसैलाब।,MISLEADING,FALSE
+86,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.849161684513092,"पीएम मोदी ने कहा, देश की गरीबी एक झट के में हटा दूंगा।",MISLEADING,FALSE
+87,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8759315013885498,चौधरी जयंत सिंह ने कहा क‍ि उन्‍होंने जाट समाज का ठेका नहीं ल‍िया है।,MISLEADING,FALSE
+88,hi,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8281581401824951,भारतीय महिला खिलाड़ी ने अविश्वसनीय तरीके से पकड़ा कैच।,MISLEADING,FALSE
+89,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8714624643325806,ट्रक पर गाय की तस्वीर से दूध पीने की कोशिश करता बछड़ा।,FALSE,FALSE
+90,hi,vishvas,FALSE,MISLEADING,nli,MISLEADING,v3_model,0.8675564527511597,शराब के साथ नाचते राम मंदिर ट्रस्ट के सीईओ जितेंद्र मिश्रा का वीडियो।,FALSE,FALSE
+91,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.834428608417511,समुद्री जीव ने न‍िग‍ला जहाज,MISLEADING,FALSE
+92,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8688339591026306,हिसार में पुलिसकर्मी ने मह‍िला को पीछे से मारी लात।,FALSE,FALSE
+93,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8532777428627014,नेपाल बाढ़ में बच्चे को बचाते कुत्ते और स्कूल के डूबने का वीडियो।,FALSE,FALSE
+94,hi,vishvas,MISLEADING,ABSTAIN,nli,FALSE,v3_model,0.8682646751403809,बांग्लादेश में एक हिंदू महिला टीचर के साथ हुई मारपीट।,MISLEADING,FALSE
+95,hi,vishvas,FALSE,MISLEADING,nli,MISLEADING,v3_model,0.851264238357544,नेपाल-तिब्बत सीमा पर हिमस्खलन वाली जगह पर पहुंचा चीनी हेलीकॉप्टर।,MISLEADING,FALSE
+96,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8543703556060791,छपरा स्‍टेशन पर जलभराव,MISLEADING,FALSE
+97,hi,vishvas,MISLEADING,FALSE,nli,TRUE,v3_model,0.8356244564056396,नेपाल में मुक्तिनाथ धाम के पास मिला 31 टन का विशाल शालीग्राम स्टोन।,FALSE,FALSE
+98,hi,vishvas,MISLEADING,TRUE,nli,FALSE,v3_model,0.8493291139602661,नेपाल के रसुवा जिले में सुरक्षाकर्मियों ने आपदा के तीन दिन बाद कीचड़ में दबी एक बच्ची को बचाया।,FALSE,FALSE
+99,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8632690906524658,नरेंद्र मोदी ने कहा क‍ि देवी-देवताओं को पानी में डुबो दो।,MISLEADING,FALSE
+100,hi,vishvas,FALSE,MISLEADING,nli,MISLEADING,v3_model,0.8350930213928223,नेपाल में आई बाढ़ में बह गया घर।,MISLEADING,FALSE
+101,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8563549518585205,नेपाल में आई बाढ़ का वीडियो।,FALSE,FALSE
+102,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8614005446434021,नेपाल में बाढ़ की चपेट में आए भवनों का वीडियो।,FALSE,FALSE
+103,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8588515520095825,यह वीडियो नेपाल में बाढ़ से हुई तबाही का है।,FALSE,FALSE
+104,hi,vishvas,FALSE,MISLEADING,nli,MISLEADING,v3_model,0.8684325814247131,जंतर-मंतर पर आरक्षण विरोधी आंदोलन के बाद चर्चा के लिए तैयार हुए अमित शाह।,MISLEADING,FALSE
+105,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8618168234825134,नेपाल-चीन बॉर्डर पर आई बाढ़ के पहले और बाद की तस्वीर।,FALSE,FALSE
+106,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8671034574508667,नेपाल में बाढ़ से मची तबाही से पहले और बाद की तस्वीर।,FALSE,FALSE
+107,hi,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.841768741607666,राहुल गांधी ने कहा कि 80% रेप महिलाओं के कारण होता है।,MISLEADING,FALSE
+108,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8775171041488647,लखनऊ में दारोगा की पिटाई के बाद हुई कार्रवाई का वीडियो।,FALSE,FALSE
+109,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8588482141494751,प्रधानमंत्री नरेंद्र मोदी ने दिया सवर्णों के खिलाफ बयान।,MISLEADING,FALSE
+110,hi,vishvas,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8709548115730286,नई दिल्ली के जंतर मंतर पर जातिगत आरक्षण के खिलाफ सवर्णों का प्रदर्शन।,MISLEADING,FALSE
+111,hi,vishvas,FALSE,MISLEADING,nli,FALSE,v3_model,0.8731255531311035,राहुल गांधी के पुणे कार्यक्रम में उमड़े जनसैलाब का वीडियो।,FALSE,FALSE
+112,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8658740520477295,रामदेव ने कहा कि कांग्रेस सरकार चाहे जैसी भी हो तानाशाह नहीं थी।,FALSE,FALSE
+113,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8406224250793457,यूपी के रामपुर में नदी पार कर स्कूल जाते बच्चे।,MISLEADING,FALSE
+114,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8728641271591187,प्रधानमंत्री नरेंद्र मोदी और अमित शाह के युवा दिनों की तस्वीर।,MISLEADING,FALSE
+115,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8603008985519409,नोएडा एयरपोर्ट पर जलभराव का वीडियो।,FALSE,FALSE
+116,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8454835414886475,जिम वियर में नजर आ रही सारा तेंदुलकर।,FALSE,FALSE
+117,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.904616117477417,उत्तर प्रदेश के बाराबंकी में मुस्लिम होने की वजह से बुजुर्ग की पिटाई।,MISLEADING,FALSE
+118,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8717043995857239,छत्तीसगढ़ के कुरूद शहर में भाजपा कार्यकर्ताओं ने स्वतंत्रता दिवस पर पार्टी का झंडा फहराया।,FALSE,FALSE
+119,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8507894277572632,बीजेपी के राष्ट्रीय अध्यक्ष नितिन नवीन ने तिरंगा उल्टा फहराया।,FALSE,FALSE
+120,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8564254641532898,छात्रों के समर्थन में रांची पहुंचे CJP के संस्थापक अभिजीत दीपके।,FALSE,FALSE
+121,hi,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8438141942024231,बढ़ती आबादी और जगह की कमी के कारण मेक्सिको में डेड ज्वालामुखी के क्रेटर में बनने लगे घर।,MISLEADING,FALSE
+122,hi,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8373044729232788,12 अगस्त की रात सात सेकेंड के लिए खत्म हो जाएगी पृथ्वी की ग्रेविटी।,MISLEADING,FALSE
+123,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.84764164686203,झारखंड के आंदोलन का वीडियो।,FALSE,FALSE
+124,hi,vishvas,MISLEADING,FALSE,matched_fact_check,FALSE,v3_model,0.8938112258911133,भाई के जनाजे में शामिल होने के बाद अतीक अहमद के बेटे अली ने CM योगी से रहम की गुहार लगाई।,MISLEADING,FALSE
+125,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8553102016448975,सीजेपी प्रवक्‍ता सौरव दास झारखंड में छात्रों के प्रदर्शन में शामिल हुए हैं।,FALSE,FALSE
+126,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8893743753433228,भारत में हिंदू लड़के ने मुस्लिम लड़की को लात मारा।,MISLEADING,FALSE
+127,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.890775740146637,नेपाल में सांप्रदायिक हिंसा के बाद मुसलमानों के साथ मारपीट करते लोग।,FALSE,FALSE
+128,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.858008623123169,रांची में जारी छात्र आंदोलन के बीच झारखंड कांग्रेस चीफ से मिले सीजेपी संस्थापक अभिजीत दीपके।,FALSE,FALSE
+129,hi,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8571364283561707,रांची में हो रहे छात्रों के आंदोलन का वीडियो।,FALSE,FALSE
+130,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.85667484998703,नेपाल में 'हिंदू राष्ट्र' की मांग को लेकर हिंसक प्रदर्शन हुआ।,FALSE,FALSE
+131,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8902848958969116,गोवंश की गोतस्करी कर रही मुस्लिम महिलाओं की पिटाई।,MISLEADING,FALSE
+132,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8669514656066895,अमित शाह का इस्तीफा मांगते हुए लोगों ने दिल्ली में किया प्रदर्शन।,FALSE,FALSE
+133,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8626266717910767,भाजपा नेता राजेश यादव के बेटे ने की बीजेपी की आलोचना।,MISLEADING,FALSE
+134,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8771743774414062,बांकीपुर में प्रशांत किशोर की जीत पर मनोज तिवारी की प्रतिक्रिया।,FALSE,FALSE
+135,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8730422258377075,"WHO की चेतावनी, भारत में मिलावटी दूध के कारण 87% लोगों को कैंसर का खतरा।",FALSE,FALSE
+136,hi,vishvas,MISLEADING,ABSTAIN,nli,FALSE,v3_model,0.8638820648193359,जयपुर में UGC के नए नियमों के विरोध में आयोजित रैली पर पुलिस ने किया लाठीचार्ज।,FALSE,FALSE
+137,hi,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8660763502120972,स्पेन की सेना ने अवैध घुसपैठियों को भगाने के लिए उन पर सुअर का मीट फेंका।,FALSE,FALSE
+138,hi,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8592488169670105,कंगना के आपत्तिजनक बयान के बाद महिलाओं ने उनके साथ मारपीट की।,FALSE,FALSE
+139,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8538623452186584,पीएम मोदी का सम्मान करने के लिए उनकी गाड़ी से उतर कर सामने आए जेपी नड्डा,MISLEADING,FALSE
+140,hi,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8541083335876465,पटना इस्कॉन मंदिर में आतंकी हमला।,FALSE,FALSE
+141,hi,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8648301959037781,सीएम रेखा गुप्ता ने कहा-धर्मेंद्र प्रधान को भारत रत्न मिलना चाहिए।,MISLEADING,FALSE
+142,hi,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8372806310653687,जंतर-मंतर पर 29 जुलाई 2026 से फिर से प्रदर्शन शुरू हो गया है।,FALSE,FALSE
+143,hi,vishvas,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8637305498123169,CJP के प्रदर्शन में शामिल लड़कियों को दिल्ली पुलिस और बजरंग दल के सदस्यों ने पकड़ा।,MISLEADING,FALSE
+144,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.866101086139679,कॉकरोच जनता पार्टी के अभिजीत आंदोलन खत्म होने के बाद अमेरिका लौटे।,FALSE,FALSE
+145,hi,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8896681070327759,आगरा में BJP ऑफिस में एक दलित के सोफे पर बैठने पर कार्यकर्ताओं ने पिटाई कर दी।,MISLEADING,FALSE
+146,hi,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8813109397888184,प्रदर्शन के दौरान एक मुस्लिम शख्स ने गाड़ी में आग लगाने की कोशिश की।,MISLEADING,FALSE
+147,hi,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8668480515480042,केन्‍द्रीय शिक्षा मंत्री धर्मेंद्र प्रधान के सामने कांग्रेस सांसद रेणुका चौधरी ने सरकार पर कसा तंज।,FALSE,FALSE
+148,hi,vishvas,MISLEADING,TRUE,nli,FALSE,v3_model,0.8914508819580078,जंतर-मंतर पर प्रदर्शन के दौरान युवक ने इस्लामी नारे लगाए।,FALSE,FALSE
+149,hi,vishvas,MISLEADING,MISLEADING,matched_fact_check,MISLEADING,v3_model,0.8942010402679443,दिल्ली पुलिस के लाठीचार्ज में चोटिल बच्चे।,MISLEADING,FALSE
+150,en,vishvas,FALSE,MISLEADING,nli,TRUE,v3_model,0.8317468166351318,"Rajnath Singh said,",MISLEADING,FALSE
+151,en,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8796207308769226,"Video of 'Vote Bachao, Desh Bachao' rally.",MISLEADING,FALSE
+152,en,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.875193178653717,A Muslim man participated in a protest in Delhi while wearing a Sikh turban.,MISLEADING,FALSE
+153,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.831842303276062,Rahul Gandhi did not give Mallikarjun Kharge a place at the breakfast table.,MISLEADING,FALSE
+154,en,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.9025602340698242,A view of the eruption at Indonesia's 'Anak Krakatau' volcano.,FALSE,FALSE
+155,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8421058654785156,Prime Minister Narendra Modi gave a statement against the upper castes.,MISLEADING,FALSE
+156,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8341611623764038,BJP National President Nitin Nabin hoisted the tricolor upside down.,MISLEADING,FALSE
+157,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8288881182670593,JP Nadda got out of his car to pay respect to PM Modi.,MISLEADING,FALSE
+158,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8293905258178711,Rahul Gandhi and Abhijeet Dipke were seen with Khalistani leaders Pannu and Soros.,MISLEADING,FALSE
+159,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8048533201217651,Kangana was not assaulted by women after her objectionable statement.,MISLEADING,FALSE
+160,en,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8166972398757935,"After Pradhan's resignation, Salman said,",MISLEADING,FALSE
+161,en,vishvas,FALSE,MISLEADING,nli,MISLEADING,v3_model,0.825553297996521,"Following directives to take action against anti-social elements, Abhijit Deepke folded his hands before the police",MISLEADING,FALSE
+162,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8775172233581543,Picture of Cockroach Janata Party's protest.,MISLEADING,FALSE
+163,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8180738687515259,Naseeruddin Shah reached Jantar Mantar to support the CJP movement.,MISLEADING,FALSE
+164,en,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8240684270858765,A girl opened fire on a man who was harassing her.,MISLEADING,FALSE
+165,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.832970380783081,Beauty in Black woman seen in the stadium during the FIFA World Cup.,MISLEADING,FALSE
+166,en,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.9010298252105713,Video of Prime Minister Narendra Modi's makeup.,MISLEADING,FALSE
+167,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8164277076721191,The anti-Hindi movement started in Tamil Nadu after J Vijay became the Chief Minister.,MISLEADING,FALSE
+168,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8298100233078003,TMC leader Sayoni Ghosh danced on stage during the elections.,MISLEADING,FALSE
+169,en,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.9055736064910889,Pakistani Flag Being Waved During PM Modi's Hyderabad Visit.,MISLEADING,FALSE
+170,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8590720891952515,"On the demand for the Education Minister’s resignation in the NEET paper leak case, Rajnath said that there are no resignations in our government.",MISLEADING,FALSE
+171,en,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8908810615539551,Video of illegal immigrants being expelled from Bengal after the BJP's victory.,MISLEADING,FALSE
+172,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.861655056476593,An archive page of 'The Hindu' from 1967 showing Indira Gandhi's appeal not to buy gold.,MISLEADING,FALSE
+173,en,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8355907201766968,Mamata Banerjee fainted after losing the election.,MISLEADING,FALSE
+174,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8691173791885376,First video of the cruise accident in Jabalpur.,MISLEADING,FALSE
+175,en,vishvas,FALSE,MISLEADING,nli,TRUE,v3_model,0.8098888397216797,Frontline has published a cover story on the 'Vijay Wave'.,MISLEADING,FALSE
+176,en,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8653154373168945,"In Tamil Nadu, Rahul Gandhi praised AIADMK instead of DMK.",MISLEADING,FALSE
+177,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8273622393608093,The man who sold Jhalmuri to PM Modi in Jhargram turned out to be an SPG jawan.,MISLEADING,FALSE
+178,en,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.9048537611961365,Video of TMC workers indulging in violence during the West Bengal Assembly elections.,MISLEADING,FALSE
+179,en,vishvas,MISLEADING,FALSE,nli,TRUE,v3_model,0.8181555271148682,CRPF tightens its grip before elections in West Bengal.,MISLEADING,FALSE
+180,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.7844841480255127,Hezbollah attacked Israeli military headquarters.,MISLEADING,FALSE
+181,en,vishvas,FALSE,MISLEADING,nli,FALSE,v3_model,0.8809570670127869,Police misbehaving with workers during a protest in Noida.,MISLEADING,FALSE
+182,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8619722127914429,A TMC worker who was threatened for votes was beaten up in Murshidabad.,MISLEADING,FALSE
+183,en,vishvas,FALSE,MISLEADING,nli,TRUE,v3_model,0.8513179421424866,Army lathicharges TMC workers in West Bengal.,MISLEADING,FALSE
+184,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8401597738265991,Photo of the American pilot who was safely evacuated from Iran.,MISLEADING,FALSE
+185,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8990783095359802,PM Modi's photoshoot during the election campaign in Kerala.,MISLEADING,FALSE
+186,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8617839217185974,"Video depicts Russian oil refineries, targeted by Ukraine.",MISLEADING,FALSE
+187,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8450528979301453,Prime Minister Modi went to the hospital and met Sonia Gandhi.,MISLEADING,FALSE
+188,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8565490245819092,Ish Sodhi Broke Down During India’s National Anthem At T20 World Cup Final,MISLEADING,FALSE
+189,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8557983636856079,PM Modi has announced a special aid package for the Taliban in Afghanistan during his speech in the Knesset.,MISLEADING,FALSE
+190,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8656615018844604,President Macron Criticise The Indian Air Force,MISLEADING,FALSE
+191,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.839981198310852,PM Modi admitted that Pakistan shot down India's Rafale jets.,FALSE,FALSE
+192,en,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.9040285348892212,https://www.facebook.com/reel/1216991053921620,FALSE,FALSE
+193,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.834505558013916,Monkey Defending Hanuman Idol,MISLEADING,FALSE
+194,en,vishvas,FALSE,MISLEADING,nli,TRUE,v3_model,0.8404844403266907,Video of Caged Woman Is Related To Epstein Files,MISLEADING,FALSE
+195,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8746569752693176,Photos Of PM Modi And Rahul Gandhi With Jeffrey Epstein,MISLEADING,FALSE
+196,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8958274722099304,Video from Islamabad Mosque Attack,FALSE,FALSE
+197,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.82585608959198,ICC has Imposed A One-Year Ban On The Pakistan Cricket Board,MISLEADING,FALSE
+198,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8488650918006897,PM Modi Ignore The President,MISLEADING,FALSE
+199,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8851944208145142,Bulletin Claiming BJP Defeat in Assam via 'Intelligence Report',MISLEADING,FALSE
+200,en,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8856248259544373,Recent Video Of US Flag Burning In Iranian Parliament,MISLEADING,FALSE
+201,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8549678325653076,Protesters in Iran express their dissent by turning on the flashlights on their mobile phones.,MISLEADING,FALSE
+202,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8353204131126404,Image Of Maduro In US DEA Custody,MISLEADING,FALSE
+203,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8292632699012756,US Navy seizes Russian oil tanker coming from Venezuela,MISLEADING,FALSE
+204,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.836823046207428,"Owaisi said that if the persecution increases, Indian Muslims could side with Pakistan.",MISLEADING,FALSE
+205,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8645793795585632,Video of the US military operation to capture Nicolas Maduro.,MISLEADING,FALSE
+206,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8598566055297852,"RJD chief Lalu Prasad Yadav could not hold back his tears while leaving his government bungalow (10 Circular Road, Patna) after 20 years",MISLEADING,FALSE
+207,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8569189310073853,Some businessmen in Germany have told Rahul Gandhi that he is responsible for the anti-business atmosphere in the country.,MISLEADING,FALSE
+208,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8837730288505554,Video of ongoing protest to save the Aravalli range in Rajasthan.,MISLEADING,FALSE
+209,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8863990306854248,Priyanka Gandhi Speaking About Atrocities Against Hindus And Christians In Bangladesh After The All-Party Meeting,MISLEADING,FALSE
+210,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8461758494377136,Javed Akhtar Support Nitish Kumar In The Hijab Controversy,MISLEADING,FALSE
+211,en,vishvas,MISLEADING,FALSE,nli,TRUE,v3_model,0.8492257595062256,"Shelf Cloud spotted over spotted over Haridwar on December 18, 2025.",MISLEADING,FALSE
+212,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8514660596847534,Viral Video Is From Lionel Messi Event,MISLEADING,FALSE
+213,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8720583915710449,Australian PM Announcing Cancellation Of Visas For Pakistani Citizens,MISLEADING,FALSE
+214,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8582733273506165,External Affairs Minister S Jaishankar wrote a letter to the French ambassador after the delivery timeline for the Rafale jets was leaked.,MISLEADING,FALSE
+215,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8228647708892822,Brave Man Who Disarmed Gunman In Sydney Attack Is Named Edward Crabtree,MISLEADING,FALSE
+216,en,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8580228686332703,Om Birla said that the Central Government will provide annual assistance of Rs 12 thousand to families with income less than Rs 5 lakh.,MISLEADING,FALSE
+217,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.847595751285553,"During his visit to India, Putin visited the temples in Ayodhya and Ujjain along with Modi.",MISLEADING,FALSE
+218,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8250992298126221,"The Babri Masjid has been rebuilt, now we have peace.",MISLEADING,FALSE
+219,en,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8305569887161255,"Amid the recent IndiGo crisis, passengers ate on the runway.",MISLEADING,FALSE
+220,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.813850998878479,Udhayanidhi Stalin operating the computer without turning it on.,MISLEADING,FALSE
+221,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8458741307258606,"The Sachar Committee had recommended that if a Muslim casts one vote, it will be counted as two votes.",MISLEADING,FALSE
+222,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8798174262046814,Former Prime Minister of Pakistan Imran Khan...has been murdered in jail by the Pak Army,MISLEADING,FALSE
+223,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8649135231971741,"Claim: This is loss of migrants and job-seekers, not Tejaswi's or Rahul's: Virat Kohli on Bihar election",MISLEADING,FALSE
+224,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8600613474845886,Visuals of A ‘Vote Theft Yatra’ In Patna,FALSE,FALSE
+225,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8330280780792236,Raveena Tandon's daughter Rasha Thandani wins gold medal in 80+ World Boxing,MISLEADING,FALSE
+226,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.846409022808075,A Mother Shooting Her Daughter's Killer In A German Court,MISLEADING,FALSE
+227,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.834850013256073,A Train Fell Into A River In Bareilly,MISLEADING,FALSE
+228,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.862403392791748,Mamata Banerjee Leaving Stage During National Anthem,MISLEADING,FALSE
+229,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8204342722892761,Iran Has Abolished The Legal Mandate Of Hijab,MISLEADING,FALSE
+230,en,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8843876123428345,Fact Check: Viral Video of Lieutenant General Rajiv Ghai Talking About 'Saffronisation' Of the Indian Army Is A Deepfake,MISLEADING,FALSE
+231,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8824236392974854,Amit Shah threatens to bar Biharis from Delhi/Mumbai if they don't vote for BJP.,MISLEADING,FALSE
+232,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8293020129203796,Akhilesh Yadav made a statement encouraging cow meat consumption.,MISLEADING,FALSE
+233,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.856713056564331,मोटरसाइकिल पर के.बी. हेडगेवार और बी.आर. अंबेडकर की तस्वीर,FALSE,FALSE
+234,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8456693887710571,Nitish Kumar has arrived to meet Lalu Prasad Yadav.,MISLEADING,FALSE
+235,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8556455373764038,Speech excerpts from Jawaharlal Nehru's speech,MISLEADING,FALSE
+236,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8133364915847778,Munawar Faruqui is dead,MISLEADING,FALSE
+237,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.844052791595459,"These are the same boats that people from 44 countries have sent to Gaza in more than 50, heading to break the 'siege'.",MISLEADING,FALSE
+238,en,vishvas,FALSE,MISLEADING,nli,FALSE,v3_model,0.8530392646789551,Sinkhole in Delhi,MISLEADING,FALSE
+239,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.840766191482544,Tauqeer Raza's Pro-Yogi Remarks Are Recent,MISLEADING,FALSE
+240,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8712673187255859,PM Modi said GST Will Never Succeed,MISLEADING,FALSE
+241,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8648059368133545,Migrants from Uttar Pradesh and Bihar are being chased out of Hoshiarpur and Jalandhar.,MISLEADING,FALSE
+242,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8579469919204712,Arvind Kejriwal Calls Himself A Devotee Of PM Modi,MISLEADING,FALSE
+243,en,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8675541877746582,Dr Manmohan Singh shaking hands with the Pakistani cricket team shortly after the 26/11 Mumbai terrorist attacks.,MISLEADING,FALSE
+244,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8449803590774536,Congress spokesperson Supriya Shrinate with former Congress leader Ramesh Chandra Tiwari.,MISLEADING,FALSE
+245,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.860516369342804,Gen-Z protesters attack Nepal's Pashupatinath Temple,MISLEADING,FALSE
+246,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8553388118743896,Grand Statue Of Akhilesh Yadav Is Being Built In Lucknow,MISLEADING,FALSE
+247,en,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8914504051208496,Protesters Pelting Stones At Police in Nepal,MISLEADING,FALSE
+248,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8579931259155273,Priyanka Gandhi’s ‘Tere Naam’ Remark On PM Modi Is Recent,MISLEADING,FALSE
+249,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8732624650001526,This Video Of A Woman And A Child Is From Punjab Floods,FALSE,FALSE
+250,en,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8725159168243408,Sonia Gandhi sidelined Dr Manmohan Singh as if she were superior to the Prime Minister.,MISLEADING,FALSE
+251,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8448803424835205,Instagram user ‘bjeshruchi’,MISLEADING,FALSE
+252,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8572002649307251,Kangana Ranaut Support Rahul Gandhi On 'Vote Theft' Controversy,MISLEADING,FALSE
+253,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8571749925613403,"Rajesh, who attacked Delhi Chief Minister Rekha Gupta, turned out to be an Aam Aadmi Party worker",MISLEADING,FALSE
+254,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8810728788375854,Rahul GAndhi addressing people from top of a bus during his ‘Voter Rights Yatra’ (Matdata Adhikar Yatra) in Bihar.,MISLEADING,FALSE
+255,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8205690383911133,monkeys eating with human-like discipline,MISLEADING,FALSE
+256,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.867046594619751,CEC Gyanesh Kumar addressing a press conference with a scarf bearing the BJP election symbol.,MISLEADING,FALSE
+257,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8699384927749634,Army Chief Claiming India lost 6 Fighter Jets And 250 Soldiers In Operation SIndoor,MISLEADING,FALSE
+258,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8635329008102417,Sword Attack On Biker In Bengal,MISLEADING,FALSE
+259,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8691304326057434,This Video Of An Elephant Rescuing A Baby Is Real,MISLEADING,FALSE
+260,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8495959043502808,"Amit Shah misrepresented facts by allegedly stating that Sardar Patel had protested in 1960, even though he passed away in 1950.",MISLEADING,FALSE
+261,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8636332750320435,Viral Video of Women Being Molested Is From West Bengal,MISLEADING,FALSE
+262,en,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8926063776016235,Photo of Jagdeep Dhankhar standing with folded hands in front of PM Modi.,MISLEADING,FALSE
+263,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8587174415588379,I am a farmer's son... and a farmer's son is not afraid of anyone... This is Jagdeep Dhankhar's statement from the day before yesterday,MISLEADING,FALSE
+264,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8888942003250122,IMage of Dhaka fighter jet crash.,MISLEADING,FALSE
+265,en,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.9037438035011292,Bihar police brutally assaulting women.,MISLEADING,FALSE
+266,en,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8618781566619873,"Rahul Gandhi said that you have the skills and knowledge of an orthopedic surgeon, but you are not an orthopedic surgeon!",MISLEADING,FALSE
+267,en,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8128089308738708,Bollywood comedian Govardhan Asrani has passed away.,MISLEADING,FALSE
+268,en,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8565981388092041,शिवपुरी की एक पत्रकार कवरेज के दौरान घायल हो गईं।,FALSE,FALSE
+269,en,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.896919310092926,Viral Landslide Video Is From Himachal Pradesh,MISLEADING,FALSE
+270,en,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8481348752975464,Rahul Gandhi left the press conference midway accusing the journalists of deviating from the issue.,MISLEADING,FALSE
+271,en,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8699662685394287,External Affairs Minister S Jaishankar acknowledging the loss of three Rafale fighter jets of India during the recent conflict with Pakistan.,MISLEADING,FALSE
+272,en,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.871819019317627,Man Criticising Opposition In Viral Video Is Sudhanshu Trivedi’s Son,MISLEADING,FALSE
+273,en,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8794610500335693,"footage taken by the Indian space agency ISRO's rover on the Moon, capturing a view of Earth.",MISLEADING,FALSE
+274,en,factcrescendo,MISLEADING,TRUE,nli,TRUE,v3_model,0.8328323364257812,"Hot pockets contain harmful ingredients, which cause severe health issues and should be avoided.",MISLEADING,FALSE
+275,en,factcrescendo,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8828412294387817,Footage of the arrest of those who attacked BSF personnel in Tripura.,MISLEADING,FALSE
+276,en,factcrescendo,MISLEADING,MISLEADING,matched_fact_check,MISLEADING,v3_model,0.8911500573158264,RSS Chief Mohan Bhagwat said that those who call India a Hindu Rashtra should be sent to a mental asylum.,MISLEADING,FALSE
+277,en,factcrescendo,MISLEADING,TRUE,nli,TRUE,v3_model,0.8554661870002747,"Lupilu Baby Wipes contains harmful ingredients like Polysorbate 20, EDTA, Propylene Glycol, Phenoxyethanol etc which are harmful to humans.",MISLEADING,FALSE
+278,en,factcrescendo,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.849737286567688,Muslim MPs performed namaz (Salah) inside the main chamber of the Israeli parliament.,MISLEADING,FALSE
+279,en,factcrescendo,FALSE,FALSE,nli,TRUE,v3_model,0.8620284795761108,The video shows a recent Diwali celebration in Dubai.,MISLEADING,FALSE
+280,en,factcrescendo,MISLEADING,FALSE,nli,TRUE,v3_model,0.829472541809082,Nestle Munch Bunch contains many harmful ingredients and scored 0 out of 100 when scanned using a food-scanning application.,MISLEADING,FALSE
+281,en,factcrescendo,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8583698272705078,The video shows a recent protest by the Delhi Police.,MISLEADING,FALSE
+282,en,factcrescendo,FALSE,TRUE,nli,FALSE,v3_model,0.8768423199653625,The video shows a tense situation on the Indo-China border in Arunachal Pradesh.,FALSE,FALSE
+283,en,factcrescendo,FALSE,FALSE,nli,FALSE,v3_model,0.9043087959289551,Footage of residents confronting Chinese soldiers trying to cross the border in Arunachal Pradesh,MISLEADING,FALSE
+284,en,factcrescendo,FALSE,FALSE,nli,MISLEADING,v3_model,0.8747626543045044,The video shows a recent exchange of fire between the Indian and Chinese armies along the LAC.,MISLEADING,FALSE
+285,en,factcrescendo,MISLEADING,TRUE,nli,TRUE,v3_model,0.8439513444900513,The names of the two youths arrested for harassing girls in Uttar Pradesh are Shahbaz Hossain and Muhammad Toufiq.,MISLEADING,FALSE
+286,en,factcrescendo,FALSE,FALSE,nli,TRUE,v3_model,0.8783283829689026,New ₹1000 currency note in India,MISLEADING,FALSE
+287,en,factcrescendo,MISLEADING,FALSE,nli,TRUE,v3_model,0.8268826007843018,"The price of the BYD Racco electric kei car in Sri Lanka was cut from Rs. 11.45 million to Rs. 8.75 million, a reduction of Rs. 2.7 million, within about eight days of its launch on 9 October 2026.",MISLEADING,FALSE
+288,en,factcrescendo,FALSE,FALSE,nli,TRUE,v3_model,0.838585615158081,McDonald's hides tracking chips inside its French fry containers to track customers.,MISLEADING,FALSE
+289,en,factcrescendo,MISLEADING,FALSE,nli,TRUE,v3_model,0.8508002758026123,"The video shows Nirmala Sitharaman's husband, Parakala Prabhakar, stating that Nirmala Sitharaman should be ashamed of herself for not fighting the government.",MISLEADING,FALSE
+290,en,factcrescendo,MISLEADING,FALSE,nli,TRUE,v3_model,0.8422706127166748,Protesters looted luxury stores in France and sold the goods on the streets during ongoing protests.,MISLEADING,FALSE
+291,en,factcrescendo,MISLEADING,FALSE,nli,TRUE,v3_model,0.8666988611221313,The video shows the Bangladeshi nationals who were executed in Saudi Arabia.,FALSE,FALSE
+292,en,factcrescendo,FALSE,FALSE,nli,TRUE,v3_model,0.8541059494018555,The video shows the daughter of the Bangladeshi nationals who were executed in Saudi Arabia recently.,FALSE,FALSE
+293,en,factcrescendo,MISLEADING,FALSE,nli,TRUE,v3_model,0.869484543800354,Image of Bangladeshi couple executed in Mecca for an indecent act,MISLEADING,FALSE
+294,en,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8460552096366882,Philadelphia Cream Cheese contains natamycin and is bathed in lactic acid. These two ingredients are known to cause health issues and are considered unsafe.,MISLEADING,FALSE
+295,en,factcrescendo,MISLEADING,FALSE,nli,TRUE,v3_model,0.8648549318313599,The videos show the recent execution of the Bangladeshi couple in Saudi Arabia.,FALSE,FALSE
+296,en,factcrescendo,FALSE,FALSE,nli,TRUE,v3_model,0.8257482647895813,Protesters take over the French stock exchange during the protest.,MISLEADING,FALSE
+297,en,factcrescendo,MISLEADING,FALSE,nli,TRUE,v3_model,0.8707439303398132,This video shows a massive demonstration that took place against the BJP government in Odisha.,MISLEADING,FALSE
+298,en,factcrescendo,MISLEADING,FALSE,nli,TRUE,v3_model,0.8411853313446045,Activist Greta Thunberg recently joined a protest in Trafalgar Square in London in solidarity with the Indian students.,MISLEADING,FALSE
+299,en,factcrescendo,FALSE,FALSE,nli,FALSE,v3_model,0.8710076212882996,The video shows the Army beating up CJP protesters.,MISLEADING,FALSE
+300,mr,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8435799479484558,रामायणम् चित्रपटातून सनी देओलचा हनुमान लूक लीक झाला.,MISLEADING,FALSE
+301,mr,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8622834086418152,दिल्लीतील जंतरमंतरवर आंदोलकांची मोठी गर्दी जमली होती.,MISLEADING,FALSE
+302,mr,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8324258923530579,स्पेनमध्ये भगवान गणेशाची मूर्ती चर्चच्या आत आणण्यात आली,MISLEADING,FALSE
+303,mr,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8323878645896912,राहुल गांधींनी नाश्त्याच्या टेबलवर मल्लिकार्जुन खरगे यांना जागा दिली नाही.,MISLEADING,FALSE
+304,mr,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8633509874343872,मद्याच्या ग्लासासह नाचणारे राम मंदिर ट्रस्टचे CEO जितेंद्र मिश्रा यांचा व्हिडिओ.,FALSE,FALSE
+305,mr,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8681749701499939,राहुल गांधींच्या पुणे येथील कार्यक्रमात जमलेल्या प्रचंड गर्दीचा व्हिडिओ.,FALSE,FALSE
+306,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.842559278011322,भाजपचे राष्ट्रीय अध्यक्ष नितीन नवीन यांनी तिरंगा उलटा फडकवला.,FALSE,FALSE
+307,mr,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8497024774551392,रांचीमध्ये सुरू असलेल्या विद्यार्थी आंदोलनादरम्यान सीजेपीचे संस्थापक अभिजित दीपके यांनी झारखंड काँग्रेसच्या अध्यक्षांची भेट घेतली.,FALSE,FALSE
+308,mr,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8579286336898804,राहुल गांधी आणि अभिजीत दीपक खलिस्तानी नेते पन्नू आणि सोरोस यांच्यासोबत दिसले.,FALSE,FALSE
+309,mr,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8366042375564575,भारतीय हद्दीत ६० किलोमीटरपर्यंत घुसखोरी केलेल्या चिनी सैन्याने भारतीय नागरिकांवर गोळीबार केला.,FALSE,FALSE
+310,mr,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8683643341064453,हा व्हिडिओ अयोध्येतील राम मंदिरात एका पुजाऱ्याने नैवेद्य 'चोरल्या'चा आहे.,FALSE,FALSE
+311,mr,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8363552689552307,पंतप्रधान मोदींनी 'झुरळ जनता पार्टी'चे संस्थापक अभिजीत दीपके यांची भेट घेतली.,FALSE,FALSE
+312,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.827451229095459,अण्णा हजारे यांनीही सरन्यायाधीशांच्या पत्रकार परिषदेला हजेरी लावली.,FALSE,FALSE
+313,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8315528631210327,रवी किशन यांनी पंतप्रधान मोदींच्या विरोधात वक्तव्य केले.,MISLEADING,FALSE
+314,mr,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8585873246192932,पंतप्रधान नरेंद्र मोदी यांच्या मेकअपचा व्हिडिओ.,MISLEADING,FALSE
+315,mr,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8454514741897583,"पंतप्रधान मोदी म्हणाले,",MISLEADING,FALSE
+316,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8346603512763977,"'द हिंदू' वृत्तपत्राचे 1967 सालचे संग्रहित पान, ज्यावर इंदिरा गांधींनी सोने न खरेदी करण्याचे केलेले आवाहन दर्शवले आहे.",FALSE,FALSE
+317,mr,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8693967461585999,झाडग्राममध्ये झालमुरीला पंतप्रधान मोदींना विकणारी व्यक्ती एसपीजी जवान असल्याचे निष्पन्न झाले.,FALSE,FALSE
+318,mr,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8479533195495605,राजस्थानच्या माजी मुख्यमंत्री वसुंधरा राजे यांनी महिला आरक्षण विधेयकाविरोधात मोहन भागवत यांना पत्र लिहिले.,FALSE,FALSE
+319,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8233757615089417,नोएडातील आंदोलनादरम्यान कामगारांनी कारखान्याला आग लावली.,MISLEADING,FALSE
+320,mr,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8580379486083984,इराणमधील लोकांनी एका अमेरिकन लढाऊ विमानाच्या वैमानिकाला पकडले आहे.,FALSE,FALSE
+321,mr,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8383198976516724,पंतप्रधान मोदी रुग्णालयात गेले आणि सोनिया गांधी यांना भेटले.,MISLEADING,FALSE
+322,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8398598432540894,सलमान खान यांनी विराट कोहली यांना देशद्रोही म्हटले,FALSE,FALSE
+323,mr,vishvas,MISLEADING,TRUE,nli,TRUE,v3_model,0.8390868902206421,सनी देओलची वाईट अवस्था,MISLEADING,FALSE
+324,mr,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8341115117073059,हा तोच बस अपघात आहे ज्यामध्ये भारतीय यात्रेकरूंचा मृत्यू झाला.,FALSE,FALSE
+325,mr,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8253738284111023,सनातन हिंदू राष्ट्र एकतामध्ये परदेशी पाहुण्यांनीही भाग घेतला होता.,FALSE,FALSE
+326,mr,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.853623628616333,पवन आणि ज्योती सिंग वादाबद्दल अक्षय कुमारने हा व्हिडिओ शेअर केला आहे.,MISLEADING,FALSE
+327,mr,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8558247685432434,बिहारमधील काही लोकांनी भाजपच्या नेत्याला साडी नेसवून भाजपचा निषेध केला.,MISLEADING,FALSE
+328,mr,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8632775545120239,कंगना राणावतने बिहार आणि उत्तर प्रदेशमध्ये मतदान चोरीची कबुली दिली,FALSE,FALSE
+329,mr,vishvas,FALSE,MISLEADING,nli,TRUE,v3_model,0.8337581157684326,पंजाबमध्ये आलेल्या पुराचा व्हिडिओ.,FALSE,FALSE
+330,mr,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8339076042175293,विराट कोहली आणि अनुष्काने साजरी केली गणेश चतुर्थी.,MISLEADING,FALSE
+331,mr,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8685832023620605,"न्यू यॉर्क टाईम्सचे संपादक जोसेफ होप यांनी पंतप्रधान नरेंद्र मोदी यांच्याबद्दल एक वादग्रस्त लेख प्रकाशित केला आहे, ज्यामध्ये भारताच्या वाढत्या शक्ती आणि जागतिक रणनीतींबद्दल अनेक दावे केले गेले आहेत.",FALSE,FALSE
+332,mr,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8707919120788574,बिहारमध्ये दलित नेता सोफ्यावर बसल्यानंतर भाजप कार्यकर्त्यांनी त्याला बेदम मारहाण केली.,FALSE,FALSE
+333,mr,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8362699747085571,प्रसिद्ध गायिका आशा भोसले यांचे निधन,FALSE,FALSE
+334,mr,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8347451090812683,सलमान खान यांचे निधन झाले आहे.,FALSE,FALSE
+335,mr,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8550354242324829,हे वलसाड येथील DPS SCHOOL Rajbag येथील शिक्षक शकील अहमद अन्सारी आहेत.,MISLEADING,FALSE
+336,mr,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8893373608589172,अझरबैजानच्या पंतप्रधानांनी एका महिलेला अयोग्यरित्या स्पर्श केला,FALSE,FALSE
+337,mr,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8579655885696411,आग्रा ताजमहालमध्ये सिंहाचा हल्ला,MISLEADING,FALSE
+338,mr,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8440099954605103,भारताने पाकव्याप्त काश्मीरमध्ये केली लष्करी कारवाई.,FALSE,FALSE
+339,mr,vishvas,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8588841557502747,महाराष्ट्र पोलिस उपनिरीक्षकाच्या समोर EVMमध्ये छेडछाड करण्यात आली.,FALSE,FALSE
+340,mr,vishvas,MISLEADING,TRUE,nli,TRUE,v3_model,0.8469620943069458,दुचाकीवरून मृतदेह घेऊन जाणाऱ्या व्यक्तीचा हा व्हिडिओ अलीकडील आहे.,FALSE,FALSE
+341,mr,vishvas,MISLEADING,TRUE,nli,TRUE,v3_model,0.8716694116592407,एका पोलिस कर्मचाऱ्याने एका महिलेसोबत जबरदस्तीने शारीरिक संबंध ठेवल्याचा अलीकडील व्हिडिओ,FALSE,FALSE
+342,mr,vishvas,MISLEADING,FALSE,nli,TRUE,v3_model,0.8458707332611084,नागपूरमध्ये झाला हिंसाचार,MISLEADING,FALSE
+343,mr,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8473801612854004,संजय राऊत यांनी औरंगजेबाच्या कबरीला शौर्याचे प्रतीक म्हटले.,FALSE,FALSE
+344,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8419215679168701,अनुप जलोटा यांनी त्यांचा धर्म बदलला आहे.,MISLEADING,FALSE
+345,mr,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8309343457221985,गोव्यात आलेल्या भीषण वादळामुळे 12 हजार लोकांचा मृत्यू,MISLEADING,FALSE
+346,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8439812660217285,शाहरुख खानचा हा व्हिडिओ महाकुंभाचा आहे,FALSE,FALSE
+347,mr,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8248233199119568,मुंबईत कोसळली 21 मजली इमारत.,MISLEADING,FALSE
+348,mr,vishvas,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.841017484664917,महाराष्ट्रातील जलगांवमध्ये झालेल्या ट्रेन अपघाताची चित्रे.,MISLEADING,FALSE
+349,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8399645090103149,प्रयागराजमध्ये छत्रपती शिवाजी महाराजांचा एक मोठा पुतळा बसवण्यात आला.,FALSE,FALSE
+350,mr,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8500813245773315,"मुंबईत आदित्य ठाकरे यांच्या डान्स बारवर छापा, सुरक्षितपणे मुलींची सुटका.",MISLEADING,FALSE
+351,mr,vishvas,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8661237955093384,महाराष्ट्रात नमाज पठण करणाऱ्या लोकांचा व्हिडिओ.,MISLEADING,FALSE
+352,mr,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8365778923034668,"भारतीय संसदेची ही प्रतिमा भारताचा भूतकाळ, भविष्यकाळ आणि वर्तमानकाळ सर्व काही दाखवत आहे",FALSE,FALSE
+353,mr,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8589308261871338,आंबेडकर जयंतीच्या दिवशी 500 रुपयांच्या आंबेडकर सीरीजच्या नोटा केंद्र सरकार जारी करेल.,FALSE,FALSE
+354,mr,factcrescendo,MISLEADING,ABSTAIN,nli,FALSE,v3_model,0.8562335968017578,स्टेट बँक ऑफ इंडियाच्या मुद्रा योजनेअंतर्गत तरुण उद्योजकांना 5 ते 20 लाख रुपयांचे बिनव्याजी कर्ज मिळत.,MISLEADING,FALSE
+355,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8390933275222778,महाराष्ट्र सरकारने लागू केलेले 5 नियम न पाळल्यास पिवळ्या आणि केशरी रेशनकार्डधारकांचे मोफत धान्य 1 नोव्हेंबर पासून बंद होणार.,FALSE,FALSE
+356,mr,factcrescendo,FALSE,FALSE,nli,TRUE,v3_model,0.8407135009765625,फ्रान्सच्या अलीकडील आंदोलनात आयफेल टॉवरवर पॅलेस्टाईनचा झेंडा फडकवण्यात आला.,FALSE,FALSE
+357,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8692728281021118,दिल्लीतील कॉकरोच जनता पार्टीचे निदर्शने रोखण्यासाठी प्रशासनाने रस्त्यावर कचरा टाकला.,FALSE,FALSE
+358,mr,factcrescendo,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8613200187683105,दलित शिक्षिकेवर अंडी फेकल्याचा दावा दिशाभूल करणारा; वाचा सत्य,FALSE,FALSE
+359,mr,factcrescendo,FALSE,FALSE,nli,MISLEADING,v3_model,0.8565720319747925,महाराष्ट्र राज्य मार्ग परिवहन महामंडळ अंतर्गत भरती प्रक्रिया नाही; वाचा सत्य,MISLEADING,FALSE
+360,mr,factcrescendo,MISLEADING,TRUE,nli,TRUE,v3_model,0.878340482711792,इंडोनेशियातील ज्वालामुखीच्या उद्रेकाचा तो व्हिडिओ AI ने तयार केलेला; वाचा सत्य,FALSE,FALSE
+361,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8738759756088257,बांगलादेशात हिंदू शिक्षिकेला मारहाण केल्याचा दावा दिशाभूल करणारा; वाचा सत्य,FALSE,FALSE
+362,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8655920028686523,नेपाळमधील अलीकडच्या पुरातून वाचली बुद्ध मूर्ती? जुना व्हिडिओ नव्याने व्हायरल,MISLEADING,FALSE
+363,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8619097471237183,नेपाळमध्ये पुरात अडकलेल्या व्यक्तीचा हत्तीने जीव वाचवला का? वाचा सत्य,FALSE,FALSE
+364,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8303123712539673,आयएएस अधिकारी तुकाराम मुंढे यांची राजस्थानमध्ये बदली झाली का? वाचा सत्य,MISLEADING,FALSE
+365,mr,factcrescendo,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8568747043609619,रक्षाबंधनानिमित्त महिलांना खरंच मोफत बस प्रवास मिळणार आहे का? वाचा सत्य काय आहे,MISLEADING,FALSE
+366,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8599355220794678,बिहारच्या गयामधील थार अपघाताचा व्हिडिओ सीजेपी आंदोलनाचा असल्याचा दावा,FALSE,FALSE
+367,mr,factcrescendo,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8641976714134216,फुकेत-दिल्ली विमानातील टर्ब्युलन्सशी जोडून 2018 चा जुना व्हिडिओ व्हायरल,MISLEADING,FALSE
+368,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8698594570159912,मुख्यमंत्री जोसेफ विजय यांनी सीजेपीच्या जंतर-मंतर आंदोलनाला भेट दिली का? जाणून घ्या सत्य,MISLEADING,FALSE
+369,mr,factcrescendo,FALSE,FALSE,nli,TRUE,v3_model,0.8644683361053467,"10, 20, 50 आणि 100 रुपयांच्या जुन्या नोटा बंद होणार? जाणून घ्या सत्य",MISLEADING,FALSE
+370,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.865074872970581,फॅक्ट चेक : ‘पेन बॉम्ब’च्या नावाने व्हायरल होणारा दावा खोटा; जाणून घ्या सत्य,FALSE,FALSE
+371,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8483740091323853,हाजी अली दर्गाबाहेर हिंदू तरुणाची चाकूने भोसकून हत्या झाली का? जाणून घ्या सत्य,MISLEADING,FALSE
+372,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.864073634147644,आयएएस अधिकारी तुकाराम मुंढे यांना धमकी दिल्याचा जुना व्हिडिओ नव्याने व्हायरल; वाचा सत्य,FALSE,FALSE
+373,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8825658559799194,Fact Check: पंतप्रधान मोदींनी देशाचे सोने विकल्याची कबुली दिली का? जाणून घ्या सत्य,MISLEADING,FALSE
+374,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8623758554458618,ऑनलाइन जनगणना संदर्भातील ‘संस्कृत भाषा’ मेसेज दिशाभूल करणारा; वाचा सत्य,FALSE,FALSE
+375,mr,factcrescendo,FALSE,FALSE,nli,MISLEADING,v3_model,0.8742141723632812,मुख्यमंत्री आणि सलमान खान यांनी गरजू रुग्णांसाठी ‘सहायता निधी’ कक्ष सुरू केला का? वाचा सत्य,FALSE,FALSE
+376,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.856311559677124,इंडेन एक्स्ट्रा तेज सिलिंडरचा व्हिडिओ उत्तराखंडमधील ‘गोबर गॅस सिलिंडर’ म्हणून व्हायरल,FALSE,FALSE
+377,mr,factcrescendo,MISLEADING,TRUE,nli,TRUE,v3_model,0.8513752222061157,धुरंधर चित्रपटाचा इफेक्ट म्हणून असंबंधित व्हिडिओ व्हायरल; वाचा सत्य,FALSE,FALSE
+378,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8520203232765198,दक्षिण कोरियातील घटनेचा व्हिडिओ कतारमध्ये इराणचा हल्ला म्हणून व्हायरल,FALSE,FALSE
+379,mr,factcrescendo,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8673559427261353,इस्रायलमधील एअरबेसवरील इराणच्या हल्ल्याचा दावा खोटा; जुना व्हिडिओ भ्रामक पद्धतीने व्हायरल,FALSE,FALSE
+380,mr,factcrescendo,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8758434653282166,FACT CHECK : एआय व्हिडिओ इराणचा इस्रायलवरील हल्ल्याचे खरे दृष्य म्हणून व्हायरल,FALSE,FALSE
+381,mr,factcrescendo,MISLEADING,TRUE,nli,FALSE,v3_model,0.8749868869781494,पीएम नेतान्याहू पळत असल्याचा जुना व्हिडिओ इस्रायल-इराण संघर्षाशी जोडून व्हायरल,FALSE,FALSE
+382,mr,factcrescendo,FALSE,TRUE,nli,MISLEADING,v3_model,0.8601562976837158,इस्रायलच्या विमानतळावर इराणच्या हल्ल्याचा दावा करत असंबंधित व्हिडिओ व्हायरल,FALSE,FALSE
+383,mr,factcrescendo,MISLEADING,ABSTAIN,nli,FALSE,v3_model,0.8690375089645386,सैन्य सरावाचा जुना व्हिडिओ पाकिस्तानी जहाजावर इराणच्या हल्ल्याचा म्हणून व्हायरल,FALSE,FALSE
+384,mr,factcrescendo,FALSE,TRUE,nli,MISLEADING,v3_model,0.8566792607307434,"पीएम मोदींनी राफेलबाबत नुकसान मान्य केल्याचा दावा खोटा, AI व्हिडिओ व्हायरल",FALSE,FALSE
+385,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8556880950927734,तेलुगू गाण्याच्या शूटिंगचे फोटो आरक्षणामुळे मृत मुलीचा म्हणून व्हायरल,FALSE,FALSE
+386,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8698068261146545,पाकिस्तानमध्ये हिंदू नववधूचे अपहरण झाल्याचा व्हायरल व्हिडिओ स्क्रिप्टेड आहे,FALSE,FALSE
+387,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8576449155807495,UGC वरील स्थगितीनंतर CM योगी आणि राजनाथ सिंह यांनी आनंद साजरा केला का? वाचा सत्य,MISLEADING,FALSE
+388,mr,factcrescendo,FALSE,TRUE,nli,MISLEADING,v3_model,0.8709964156150818,अजित पवार यांच्या विमान अपघाताचे लाइव्ह फुटेज म्हणून एआय व्हिडिओ व्हायरल,FALSE,FALSE
+389,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8594483733177185,यूजीसीच्या नव्या नियमांच्या विरोधातील लाठीचार्ज म्हणून कोलकातामधील जुना व्हिडिओ व्हायरल,FALSE,FALSE
+390,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.847267746925354,"गांधींच्या शिरच्छेद झालेल्या पुतळ्याचा फोटो बांग्लादेशचा नाही, पश्चिम बंगालचा आहे",MISLEADING,FALSE
+391,mr,factcrescendo,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8779219388961792,फेसबुक पोस्टमधील भाजपची ५००० रुपयांची ऑफर निघाली फसवी; वाचा सत्य,FALSE,FALSE
+392,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8553144931793213,भाजप प्रदेश अध्यक्ष रविंद्र चव्हाण इम्तियाज जलील यांच्या पाया पडले का? वाचा सत्य,FALSE,FALSE
+393,mr,factcrescendo,FALSE,FALSE,nli,MISLEADING,v3_model,0.8621571063995361,"पीएम मोदींनी पुतिन यांना मनुस्मृती नव्हे, भगवद्गीता भेट दिली; व्हायरल दावा खोटा",FALSE,FALSE
+394,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8385435938835144,भारत सरकारने शालेय पुस्तकांवर टॅक्स लावला का ? वाचा सत्य,FALSE,FALSE
+395,mr,factcrescendo,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8762768507003784,कोलकात्याजवळील जुन्या आगीचा व्हिडिओ दिल्लीचा असल्याचा खोटा दावा,FALSE,FALSE
+396,mr,factcrescendo,MISLEADING,ABSTAIN,nli,FALSE,v3_model,0.902265191078186,मुंबईच्या लोखंडवाला पोलिसांच्या मॉक ड्रिलचा व्हिडिओ ; खऱ्या दहशतवाद्यांना अटक म्हणून व्हायरल,FALSE,FALSE
+397,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8776155114173889,व्हायरल व्हिडिओ SIR नंतर पश्चिम बंगालमधील बेकायदेशीर पळून जाणाऱ्या स्थलांतरित आहे का ? वाचा सत्य,FALSE,FALSE
+398,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8403184413909912,देवभूमी उत्तराखंड विद्यापीठाने पंतप्रधानांच्या कार्यक्रमात विद्यार्थ्यांची उपस्थिती अनिवार्य केली का ? वाचा सत्य,FALSE,FALSE
+399,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8665627837181091,सेन्सर्स असलेला भूमिगत कचराकुंडीचा हा व्हिडिओ कर्नाटकचा नाही; वाचा संपूर्ण सत्य,FALSE,FALSE
+400,mr,factcrescendo,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8448532819747925,नेदरलँड्स सरकारने RSS शताब्दी निमित्त विशेष टपाल जारी केले नाही; वाचा सत्य,FALSE,FALSE
+401,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8603395223617554,नेपाळने भ्रष्टाचार नोंदणीसाठी जारी केलेला हेल्पलाइन नंबर भारताच्या नावाने व्हायरल,FALSE,FALSE
+402,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8709776997566223,संजय राऊत यांनी राहुल गांधींवर टीका केल्याचे ट्विट सध्याचे नाही; 11 वर्ष जुनी पोस्ट व्हायरल,FALSE,FALSE
+403,mr,factcrescendo,MISLEADING,ABSTAIN,nli,FALSE,v3_model,0.870818018913269,विसर्जन मिरवणुकीत दगडफेक करणारे ते तरुण मुस्लिम नव्हते; वाचा सत्य,MISLEADING,FALSE
+404,mr,factcrescendo,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8650965094566345,पंजाबमध्ये चिमुरडा आईचा मृतदेह पाण्यातून बाहेर काढतानाचा हा व्हिडिओ नाही; वाचा सत्य,FALSE,FALSE
+405,mr,factcrescendo,FALSE,FALSE,nli,FALSE,v3_model,0.8730552196502686,आरबीआयने एक सप्टेंबरपासून 500 रुपयांच्या नोटा बँकमध्ये जमा करण्याचे आदेश दिले का? वाचा सत्य,MISLEADING,FALSE
+406,mr,factcrescendo,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8730568885803223,कर्नाटक पोलिसांनी गणपतीच्या मूर्तीला जेलबंद केले नव्हते; दिशाभूल करणारा दावा व्हायरल,FALSE,FALSE
+407,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8802369832992554,नितीन गडकरी यांनी नकार देऊनही दुचाकी वाहनांकडून टोल वसूल केला जातोय का? वाचा सत्य,MISLEADING,FALSE
+408,mr,factcrescendo,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8673701286315918,गेटवे ऑफ इंडियावर लाटा आदळतानाचा 4 वर्षे जुना व्हिडिओ व्हायरल; वाचा सत्य,FALSE,FALSE
+409,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8412138819694519,म्यानमारमधील भूकंपाचा जुना व्हिडिओ रशियातील म्हणून व्हायरल,FALSE,FALSE
+410,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8658376336097717,‘महाराष्ट्रात काम करायचे तर मराठी शिकावीच लागेल’ असे उच्च न्यायालयाने म्हटले का? वाचा सत्य,FALSE,FALSE
+411,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8774305582046509,साताऱ्यात अल्पवयीन मुलीच्या गळ्याला चाकू लावणारा आरोपी ‘मुस्लिम’ नव्हता; वाचा सत्य,MISLEADING,FALSE
+412,mr,factcrescendo,FALSE,FALSE,nli,FALSE,v3_model,0.862242579460144,अर्धनग्न अवस्थेत नाचणारी ही व्यक्ती कोणी आमदार अनिल उपाध्याय नाहीत; वाचा सत्य,FALSE,FALSE
+413,mr,factcrescendo,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8600075840950012,राहुल गांधींसोबत सेल्फी काढणारी व्यक्ती न्यायाधीश नसून वकील; वाचा सत्य,FALSE,FALSE
+414,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.856734037399292,चीनमधील जगातील सर्वात मोठा पूल म्हणून दुसऱ्याच या पर्यटनस्थळाचा फोटो व्हायरल,FALSE,FALSE
+415,mr,factcrescendo,FALSE,TRUE,nli,MISLEADING,v3_model,0.8714909553527832,दुचाकी वाहनांना महामार्गांवर टोल भरावा लागणार नाही; खोटा दावा व्हायरल,FALSE,FALSE
+416,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8535116910934448,इस्रायली जनतेने इराणची माफी मागत युद्ध थांबवण्याची विनंती केली का ? वाचा सत्य,MISLEADING,FALSE
+417,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8474330902099609,FACT-CHECK: 1 सप्टेंबरपासून टपाल पेट्या कायमस्वरूपी बंद होणार का? वाचा सत्य,MISLEADING,FALSE
+418,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8681096434593201,गुजरात विमान दुर्घटनेचा व्हिडिओ म्हणून असंबंधित जुनी क्लिप व्हायरल; वाचा सत्य,FALSE,FALSE
+419,mr,factcrescendo,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8660303354263306,बांगलादेशचे झेंडे विकणाऱ्या व्यक्तीला मारहाण केल्याचा व्हिडिओ भारतातील नाही; सत्य वाचा,FALSE,FALSE
+420,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8527912497520447,गुजरात विमान अपघात म्हणून राजस्थानमधील आगीचा व्हिडिओ व्हायरल,FALSE,FALSE
+421,mr,factcrescendo,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8738769888877869,कोविड-19 जीवाणूंमुळे होत असल्याचा खोटा मेसेज सिंगापूरच्या नावावर व्हायरल,FALSE,FALSE
+422,mr,factcrescendo,MISLEADING,FALSE,matched_fact_check,FALSE,v3_model,0.8950191736221313,अमेरिकेतील व्हिडिओ भारताच्या हल्ल्यानंतर पाकिस्तानची परिस्थिती म्हणून व्हायरल,FALSE,FALSE
+423,mr,factcrescendo,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8647204637527466,पाकिस्तानमध्ये रेडियेशन लिक जाल्याचा दावा करत असंबंधित जुना व्हिडिओ व्हायरल,FALSE,FALSE
+424,mr,factcrescendo,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8621985912322998,पाकिस्तानी हवाई दलाचा विमान प्रशिक्षक कोसळल्याचा जुना फोटो ऑपरेशन सिंदूरशी जोडून व्हायरल,FALSE,FALSE
+425,mr,factcrescendo,MISLEADING,TRUE,nli,TRUE,v3_model,0.8558696508407593,बलुचिस्तान लिबरल आर्मीने पाक आणि चीनला धमकी दिल्याचा जुना व्हिडिओ नव्याने व्हायरल,FALSE,FALSE
+426,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8589116334915161,भारत हल्ला करण्याच्या भीतीने पाकिस्तानमध्ये लोक बँकेबाहेर रांगा लावत आहेत का? वाचा सत्य,FALSE,FALSE
+427,mr,factcrescendo,MISLEADING,MISLEADING,nli,TRUE,v3_model,0.8553342819213867,तोफगोळा हल्ल्याचा 5 वर्षांपूर्वीचा व्हिडिओ पहलगाममधील घटनेशी जोडून व्हायरल,FALSE,FALSE
+428,mr,factcrescendo,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.871101975440979,भाजप नेत्याने पोलिसांना मारहाण केल्याचा जुना व्हिडिओ खोट्या दाव्यासह व्हायरल,FALSE,FALSE
+429,mr,factcrescendo,FALSE,TRUE,nli,MISLEADING,v3_model,0.8798397183418274,जमावाद्वारे पोलिसांवर दगडफेक केल्याचा व्हिडिओ पश्चिम बंगालचा नाही; वाचा सत्य,FALSE,FALSE
+430,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.871806263923645,जेसीबीला धडक देणाऱ्या हत्तीचा व्हिडिओ हैदराबादचा आहे का ? वाचा सत्य,FALSE,FALSE
+431,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8688455820083618,‘मला मराठी बोलता येत नाही’ असे बॅनर लोकांनी घेतलेल्याचा एआय व्हिडिओ खरा म्हणून व्हायरल,FALSE,FALSE
+432,mr,factcrescendo,MISLEADING,TRUE,nli,TRUE,v3_model,0.8444273471832275,वक्फ दुरुस्ती विधेयकाला मंजुरी मिळाल्यावर असदुद्दीन ओवेसींना रडू कोसळले का?,MISLEADING,FALSE
+433,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8641371726989746,हिंदुस्तान टाइम्सची रिपोर्टर अनुश्रीचा कॅमेरा हिसकावल्याची घटना 7 वर्षांपूर्वीची; वाचा सत्य,FALSE,FALSE
+434,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8834638595581055,नागपूरच्या हिंसाचारानंतर मुस्लिमांवर बहिष्कार घालण्याची मागणी? दिल्लीतील जुना व्हिडिओ व्हायरल,MISLEADING,FALSE
+435,mr,factcrescendo,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8726428151130676,मंदिरात पाणी पिल्याबद्दल दलित मुलाला मारहाण केल्याचा हा फोटो नाही; वाचा सत्य,FALSE,FALSE
+436,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8809719085693359,राजस्थानमध्ये चकमकीत जखमी झालेल्या आरोपींचा व्हिडिओ खोट्या सांप्रदायिक दाव्यासह व्हायरल,FALSE,FALSE
+437,mr,factcrescendo,FALSE,TRUE,nli,MISLEADING,v3_model,0.8785600662231445,व्हायरल व्हिडिओमध्ये नृत्य करणारी वृद्ध महिला अभिनेत्री वैजयंतीमाला नाहीत; वाचा सत्य,FALSE,FALSE
+438,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.857586145401001,बिहारच्या युवकाने गुगल हॅक केल्यावर त्याच कंपनीने त्याला 3.66 कोटीचे पॅकेज दिले का ? वाचा सत्य,MISLEADING,FALSE
+439,mr,factcrescendo,MISLEADING,TRUE,nli,TRUE,v3_model,0.8405564427375793,छावा चित्रपट बघून लोकांनी हाजी अलीला जाऊन रामनामाचा जयघोष केला का ? वाचा सत्य,FALSE,FALSE
+440,mr,factcrescendo,MISLEADING,TRUE,nli,FALSE,v3_model,0.8725723028182983,व्हायरल व्हिडिओमध्ये तलवार चालवणारी महिला दिल्लीच्या नविन मुख्यमंत्री रेखा गुप्ता नाहीत; वाचा सत्य,FALSE,FALSE
+441,mr,factcrescendo,MISLEADING,ABSTAIN,nli,FALSE,v3_model,0.8739814758300781,कुंभवरुन दिल्लीला परतलेल्या ट्रेनच्या काचो तोडल्याचा व्हिडिओ चुकीच्या दाव्यासह व्हायरल; वाचा सत्य,FALSE,FALSE
+442,mr,factcrescendo,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8685997724533081,अग्निकुंडावर झोपणाऱ्या साधूचा व्हिडिओ महाकुंभ मेळ्यातील नाही; वाचा सत्य,FALSE,FALSE
+443,mr,factcrescendo,FALSE,ABSTAIN,nli,FALSE,v3_model,0.878484845161438,व्हायरल फोटोमधील मुलगी कोटामध्ये आत्महत्या करुन सुसाईड नोट लिहिणारी कृती नाही; वाचा सत्य,FALSE,FALSE
+444,mr,factcrescendo,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8477983474731445,1 जानेवारीपासून चेकवर काळ्या शाईने लिहिण्यावर बंदी? वाचा सत्य,MISLEADING,FALSE
+445,mr,factcrescendo,FALSE,TRUE,nli,TRUE,v3_model,0.8608701229095459,लॉस एंजेलिस शहरातील आगीसंदर्भात AI व्हिडिओ व्हायरल; वाचा सत्य,FALSE,FALSE
+446,mr,factcrescendo,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.8616861701011658,तिरुपती मंदिरातील पुजाऱ्याच्या घरातून 150 कोटी रुपये सापडल्याची बातमी खोटी; वाचा सत्य,MISLEADING,FALSE
+447,mr,factcrescendo,MISLEADING,ABSTAIN,nli,FALSE,v3_model,0.863060712814331,महाराष्ट्राने नाही तर दिल्ली सरकारने महिलांसाठी बस न थांबविणाऱ्या चालकांना निलंबित करण्याचा निर्णय घेतला; वाचा सत्य,MISLEADING,FALSE
+448,mr,factcrescendo,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8639445304870605,कुत्र्यांचा गार्डनमध्ये खेळणाऱ्या मुलांवर हल्ला केल्याचा हा व्हिडिओ भारतातील नाही; वाचा सत्य,FALSE,FALSE
+449,mr,factcrescendo,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8830263018608093,पंजाबमधील महिलांच्या कुस्तीचा जुना व्हिडिओ ‘भारत-पाक सामना’ म्हणून व्हायरल,FALSE,FALSE
+450,bn,vishvas,MISLEADING,FALSE,matched_fact_check,FALSE,v3_model,0.8884741067886353,ভারতে মুসলিম হওয়ার কারণে পুলিশের অত্যাচার।,FALSE,FALSE
+451,bn,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8562877178192139,এটি ইউজিসির নতুন নিয়মের বিরুদ্ধে প্রতিবাদকারী লোকদের একটি ভিডিও।,FALSE,FALSE
+452,bn,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8701964020729065,বাংলায় বাংলাদেশি পতাকা বিক্রেতাকে BSF মারধর করেছে।,FALSE,FALSE
+453,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8451692461967468,ভারতীয় সেনার স্পেশ্যাল প্যারা কমান্ডোজরা বাংলাদেশের লালমার হাট এয়ারবেস দখল করে নেয়।,FALSE,FALSE
+454,bn,vishvas,FALSE,ABSTAIN,nli,MISLEADING,v3_model,0.860589325428009,প্রধানমন্ত্রী মোদীর সঙ্গে বৈঠকের পর প্রিয়াঙ্কা গান্ধী বাংলাদেশে হিন্দুদের ওপর হওয়া অত্যাচারের বিষয়টি উত্থাপন করেছিলেন।,FALSE,FALSE
+455,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8413397669792175,এই ভিডিওটি আসামের।,FALSE,FALSE
+456,bn,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8468114137649536,পশ্চিমবঙ্গে পাওয়া গেল ভুয়ো ভোটার আইডি কার্জের ভিডিও,FALSE,FALSE
+457,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8643733263015747,বিজেপির সাধারণ সম্পাদক রামলালের মেয়ের বিয়ে মুসলমান ফৈজান করিবের সঙ্গে। উত্তরপ্রদেশের মুখ্যমন্ত্রীও উপস্থিত রইলেন।,FALSE,FALSE
+458,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8557847142219543,ভারত-পাক ক্রিকেট ম্যাচ চলাকালীন খেলোয়াড়দের মধ্যে হওয়া লড়াইয়ের ভিডিও।,FALSE,FALSE
+459,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8638393878936768,এসআইআর এর ভয়ের কারণে পশ্চিমবঙ্গে থাকা বাংলাদেশীরা বাংলাদেশের ফিরছেন এবং এটি সেই ঘটনার ভিডিও।,FALSE,FALSE
+460,bn,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8492653369903564,আমেরিকার নিউইয়র্কে মুসলিম মেয়র হতেই সেখানে থাকা বিশেষ সম্প্রদায়ের লোকেরা আরবি ভাষাকে নিউইয়র্কের সরকারি ভাষা বানানোর দাবি করছেন।,FALSE,FALSE
+461,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8576191067695618,"একজন যুবতী ধর্ম পরিবর্তন করে মুসলিম যুবকের সঙ্গে বিয়ে করেছিলেন। বিয়ের দুই বছর পর স্বামী তাকে নির্যাতন করেন, মারধর করেন এবং বাড়ি থেকে বের করে দেন।",FALSE,FALSE
+462,bn,vishvas,FALSE,ABSTAIN,nli,FALSE,v3_model,0.8726958632469177,"পাকিস্তানের প্রধানমন্ত্রী শাহবাজ শরীফ, আমেরিকা রাষ্ট্রপতি ডোনাল্ড ট্রাম্পের জুতো চাটা অবস্থায়",FALSE,FALSE
+463,bn,vishvas,FALSE,TRUE,nli,TRUE,v3_model,0.8333523273468018,বাংলাদেশের মহিলা খেলোয়াড়েরা বুরকা পরে ক্রিকেট খেলেছে।,FALSE,FALSE
+464,bn,vishvas,MISLEADING,TRUE,nli,FALSE,v3_model,0.8594912886619568,রাহুল গান্ধীর সামনে হর হর মহাদেব স্লোগান দেওয়া তিন কংগ্রেস সদস্য বহিষ্কৃত।,FALSE,FALSE
+465,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8577721118927002,কলকাতার বেলঘরিয়ার মেঘ ফাটার ভিডিও,FALSE,FALSE
+466,bn,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8617269396781921,ভিডিওটিকে জুবিন গর্গের মৃত্যুর সাথে জোড়া হচ্ছে এবং দাবি করা হচ্ছে যে এটি তার শেষ ভিডিও।,FALSE,FALSE
+467,bn,vishvas,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8523697853088379,বিহারে মোদী-নীতীশের বিরুদ্ধে সেনা কর্মীরা।,FALSE,FALSE
+468,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8432817459106445,পাঞ্জাবে পাঠানো রেশনের ভিডিও।,FALSE,FALSE
+469,bn,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8440464735031128,চন্দ্রশেখর ফ্লোরিডা দুর্ঘটনায় অভিযুক্ত হরজিন্দর সিংয়ের পরিবারের সাথে দেখা করার জন্য পঞ্জাবে পৌঁছেছেন।,FALSE,FALSE
+470,bn,vishvas,MISLEADING,FALSE,nli,FALSE,v3_model,0.8601767420768738,এটি একটি সাম্প্রতিক ভিডিও যেখানে একটি নির্দিষ্ট দলের সমর্থকেরা রাস্তায় ঝামেলার সৃষ্টি করেছে।,FALSE,FALSE
+471,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8796025514602661,পশ্চিম বঙ্গের মুসলমান ব্যক্তি হিন্দু বাইক আরোহীর ওপর আক্রমণ করেছে।,FALSE,FALSE
+472,bn,vishvas,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.843791127204895,সমাজবাদী পার্টির টুপি পরে এক সেপাই ডিএম অফিসের বাইরে উত্তরপ্রদেশ সরকারের সমালোচনা করেছেন।,FALSE,FALSE
+473,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8516600131988525,মহিলাদের চেঞ্জিং রুমে ক্যামেরা লাগানোর কারণে সাধুদের মারধর।,FALSE,FALSE
+474,bn,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8637093901634216,এই রোহিঙ্গা মুসলমান একজন হিন্দুর বাড়িতে চুরি করতে গিয়ে ধরা পড়েছে।,FALSE,FALSE
+475,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8531434535980225,রাজস্থানের মুখ্যমন্ত্রী ভজন লাল শর্মার সম্প্রতি অ্যাক্সিডেন্ট হয়েছে এবং এই কারণেই এই ভিড় জমা হয়েছে।,FALSE,FALSE
+476,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8833723664283752,"এটি পশ্চিমবঙ্গের ভিডিও, যেখানে বিএসএফ -এর একজন জওয়ান বাংলাদেশী পতাকা বিক্রি করা ব্যক্তিকে মারধর করেন।",FALSE,FALSE
+477,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.843963623046875,"এটি আফগানিস্তানের তালিবান-বিরোধী গোষ্ঠী লিবারেশন ফ্রন্ট অফ আফগানিস্তান, যারা আনুষ্ঠানিকভাবে পহেলগাঁও হামলার প্রতিশোধ নেওয়ার সতর্কতা দিয়েছে।",FALSE,FALSE
+478,bn,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8648545742034912,আনি বাস স্ট্যান্ডে আরেকটি বড় দুর্ঘটনা,FALSE,FALSE
+479,bn,vishvas,MISLEADING,FALSE,nli,MISLEADING,v3_model,0.8538979291915894,"এই ভিডিওটি সাম্প্রতিক দিনের, এখানে পাকিস্তানের তাফতান বর্ডারে হাজার হাজার ইরানি ঢুকে পড়ার চেষ্টা করছেন।",FALSE,FALSE
+480,bn,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8329941034317017,এয়ার ইন্ডিয়া দুর্ঘটনার আগের দৃশ্য,FALSE,FALSE
+481,bn,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8196624517440796,সমুদ্রে ভগবান রামের ধনুক পাওয়া গেছে।,FALSE,FALSE
+482,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8538541197776794,পাকিস্তানের সমর্থনে স্লোগান দেওয়া সীমা হায়দার,FALSE,FALSE
+483,bn,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8593336939811707,ভারতের মুসলমানের ভিডিও,FALSE,FALSE
+484,bn,vishvas,MISLEADING,ABSTAIN,nli,TRUE,v3_model,0.8291738629341125,মহিলা অফিসার কিরণ শেখাওয়াত মাত্র 27 বছর বয়সে শহিদ হলেন।,FALSE,FALSE
+485,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8503999710083008,পাকিস্তানের সাংসদ সৈফুল্লা অব্রুর সঙ্গে অখিলেশ যাদবের ছবি।,FALSE,FALSE
+486,bn,vishvas,MISLEADING,TRUE,nli,MISLEADING,v3_model,0.8478217124938965,পশ্চিমবঙ্গে পুলিসকে লক্ষ্য করে পাথর ছোড়া হয়েছে।,FALSE,FALSE
+487,bn,vishvas,MISLEADING,ABSTAIN,nli,MISLEADING,v3_model,0.8606331944465637,পশ্চিমবঙ্গের মুর্শিদাবাদে হওয়া হিংসার পর হিন্দুদের তাড়িয়ে দেওয়া হয়।,FALSE,FALSE
+488,bn,vishvas,FALSE,TRUE,nli,FALSE,v3_model,0.8705647587776184,বিজেপি-তে যোগ দিলেন মহেন্দ্র সিংহ ধোনি।,FALSE,FALSE
+489,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8882639408111572,পশ্চিমবঙ্গের একজন হিন্দু ব্যক্তিকে একজন মুসলিম ব্যক্তি মারধর করেছে৷ এই ভিডিওটি একই ঘটনার।,FALSE,FALSE
+490,bn,vishvas,MISLEADING,TRUE,nli,FALSE,v3_model,0.8616572618484497,"ভাইরাল ছবিটি ভারতের এবং সাম্প্রতিক, যেখানে মানুষদের অস্ত্র সহ দৌড়াতে দেখা যাচ্ছে।",FALSE,FALSE
+491,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.810785710811615,প্রাকৃতিক বুদ্ধিমত্তা কৃত্রিম বুদ্ধিমত্তা (এআই) এর চেয়ে ভাল,FALSE,FALSE
+492,bn,vishvas,MISLEADING,FALSE,nli,TRUE,v3_model,0.8617140054702759,অখিলেশ যাদব অনবরত 50 দিন পর্যন্ত মহাকুম্ভের উপর প্রতিদিন যারটি টুইট করে পরিস্থিতি নষ্ট করেন এবং এরপর তিনি ইফতার করতে পৌঁছান।,FALSE,FALSE
+493,bn,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8781396150588989,পশ্চিমবঙ্গে একজন মুসলিম ব্যক্তি হিন্দু যুবতীকে বিয়ের প্রলোভন দেখিয়ে হত্যা করেছে,FALSE,FALSE
+494,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8555311560630798,"এটা ভারত-পাকিস্তান ম্যাচের পরের ভিডিও, যেখানে দুই দেশের সমর্থকদের মধ্যে সংঘর্ষ হয়েছিল।",FALSE,FALSE
+495,bn,vishvas,FALSE,FALSE,nli,TRUE,v3_model,0.8175099492073059,এটি সময় রায়নার ক্ষমা চাওয়ার পদ্ধতি।,FALSE,FALSE
+496,bn,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.886433482170105,"এই ঘটনা বাংলাদেশের, যেখানে কিছু মুসলিম যুবক একটি হাতিকে পিটিয়ে ছিল, কারণ সেটি একটি মন্দিরের সঙ্গে যুক্ত ছিল।",FALSE,FALSE
+497,bn,vishvas,FALSE,FALSE,nli,FALSE,v3_model,0.8640761375427246,"এটি দুবাইয়ের প্রিন্সের ভিডিও, যিনি ‘বন্দে মাতরম’ গাইছেন।",FALSE,FALSE
+498,bn,vishvas,FALSE,ABSTAIN,nli,TRUE,v3_model,0.8650441765785217,কানপুরে যাত্রী ভর্তি বাসে আগুন লাগে। প্রায় 200 জন মানুষ জীবন্ত পুড়ে ছাই হয়ে যান।,FALSE,FALSE
+499,bn,vishvas,FALSE,FALSE,nli,MISLEADING,v3_model,0.8526806831359863,ভারতের পাঞ্জাব পুলিশের ভিডিও।,FALSE,FALSE
+500,bn,vishvas,FALSE,TRUE,nli,MISLEADING,v3_model,0.8325289487838745,এই ভিডিওটি প্রয়াগরাজ মহাকুম্ভের।,FALSE,FALSE
+501,bn,vishvas,MISLEADING,FALSE,nli,TRUE,v3_model,0.8375695943832397,এই ভাইরাল ছবিটি সাম্প্রতিক সময়ের,FALSE,FALSE

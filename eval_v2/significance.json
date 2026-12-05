@@ -1,0 +1,337 @@
+{
+ "design": "\nevaluate_significance.py -- paired significance tests on the SAVED per-claim predictions.\n\nNo model is run and nothing about the evaluation changes: the predictions, labels,\nmetrics (accuracy, macro-F1 from evaluate_v2.py) and splits are exactly those already\nreported. This script only asks whether the differences between systems are larger\nthan chance.\n\nDesign (fixed before running):\n  * Accuracy: exact two-sided McNemar test on the discordant pairs (binomial, p=0.5).\n  * Accuracy and macro-F1: paired bootstrap of the difference (system A - system B),\n    10,000 resamples of claims, seed 0; 95% percentile CI; two-sided p =\n    2 * min(share of resamples with diff <= 0, share with diff >= 0), capped at 1.\n  * Holm correction across all comparisons within each dataset, reported alongside raw p.\n  * Comparisons (A vs B), FactDrill test (n=968): v3-v2, v3-v1, v3-TF-IDF, v3-majority,\n    v2-v1, TF-IDF-majority.  X-Fact (n=391): v3-v2, v3-TF-IDF, v3-majority, TF-IDF-majority.\n  * Added after the first run, to check a sentence already in the paper (\"v3 beat the\n    nearest-fact-check baseline on macro-F1\"): FactDrill v3 vs nearest rated fact-check.\n  * Before testing, every system's accuracy and macro-F1 is recomputed from the CSVs and\n    must match the reported JSON values; the script stops otherwise.\n\nOutput: eval_v2/significance.json\n",
+ "factdrill_test": [
+  {
+   "A": "v3",
+   "B": "v2",
+   "acc_A": 0.6962809917355371,
+   "acc_B": 0.33884297520661155,
+   "f1_A": 0.448615166903902,
+   "f1_B": 0.26630647090432347,
+   "acc_diff": 0.3574380165289256,
+   "f1_diff": 0.18230869599957855,
+   "mcnemar_A_right_B_wrong": 429,
+   "mcnemar_A_wrong_B_right": 83,
+   "mcnemar_p": 3.05032437152363e-57,
+   "acc_diff_ci95": [
+    0.3181818181818181,
+    0.39669421487603307
+   ],
+   "acc_boot_p": 0.0,
+   "f1_diff_ci95": [
+    0.14210880294109904,
+    0.22850637707711513
+   ],
+   "f1_boot_p": 0.0,
+   "mcnemar_p_holm": 1.8301946229141781e-56,
+   "acc_boot_p_holm": 0.0,
+   "f1_boot_p_holm": 0.0
+  },
+  {
+   "A": "v3",
+   "B": "v1",
+   "acc_A": 0.6962809917355371,
+   "acc_B": 0.09297520661157024,
+   "f1_A": 0.448615166903902,
+   "f1_B": 0.07899390838853633,
+   "acc_diff": 0.6033057851239669,
+   "f1_diff": 0.3696212585153657,
+   "mcnemar_A_right_B_wrong": 618,
+   "mcnemar_A_wrong_B_right": 34,
+   "mcnemar_p": 7.726212963128739e-140,
+   "acc_diff_ci95": [
+    0.5681818181818181,
+    0.6373966942148761
+   ],
+   "acc_boot_p": 0.0,
+   "f1_diff_ci95": [
+    0.3253925195963217,
+    0.4187691993520899
+   ],
+   "f1_boot_p": 0.0,
+   "mcnemar_p_holm": 5.4083490741901174e-139,
+   "acc_boot_p_holm": 0.0,
+   "f1_boot_p_holm": 0.0
+  },
+  {
+   "A": "v3",
+   "B": "TF-IDF",
+   "acc_A": 0.6962809917355371,
+   "acc_B": 0.7840909090909091,
+   "f1_A": 0.448615166903902,
+   "f1_B": 0.4940929136012966,
+   "acc_diff": -0.08780991735537191,
+   "f1_diff": -0.04547774669739457,
+   "mcnemar_A_right_B_wrong": 96,
+   "mcnemar_A_wrong_B_right": 181,
+   "mcnemar_p": 3.6660941420086795e-07,
+   "acc_diff_ci95": [
+    -0.12086776859504134,
+    -0.05475206611570249
+   ],
+   "acc_boot_p": 0.0,
+   "f1_diff_ci95": [
+    -0.08805602162924984,
+    0.0032691710156789286
+   ],
+   "f1_boot_p": 0.065,
+   "mcnemar_p_holm": 1.0998282426026038e-06,
+   "acc_boot_p_holm": 0.0,
+   "f1_boot_p_holm": 0.13
+  },
+  {
+   "A": "v3",
+   "B": "majority",
+   "acc_A": 0.6962809917355371,
+   "acc_B": 0.756198347107438,
+   "f1_A": 0.448615166903902,
+   "f1_B": 0.28705882352941176,
+   "acc_diff": -0.059917355371900904,
+   "f1_diff": 0.16155634337449026,
+   "mcnemar_A_right_B_wrong": 115,
+   "mcnemar_A_wrong_B_right": 173,
+   "mcnemar_p": 0.0007547094698850868,
+   "acc_diff_ci95": [
+    -0.09297520661157033,
+    -0.025826446280991733
+   ],
+   "acc_boot_p": 0.0008,
+   "f1_diff_ci95": [
+    0.12082065273689604,
+    0.2087583743891974
+   ],
+   "f1_boot_p": 0.0,
+   "mcnemar_p_holm": 0.0015094189397701736,
+   "acc_boot_p_holm": 0.0016,
+   "f1_boot_p_holm": 0.0
+  },
+  {
+   "A": "v2",
+   "B": "v1",
+   "acc_A": 0.33884297520661155,
+   "acc_B": 0.09297520661157024,
+   "f1_A": 0.26630647090432347,
+   "f1_B": 0.07899390838853633,
+   "acc_diff": 0.2458677685950413,
+   "f1_diff": 0.18731256251578715,
+   "mcnemar_A_right_B_wrong": 284,
+   "mcnemar_A_wrong_B_right": 46,
+   "mcnemar_p": 5.2340112499135166e-43,
+   "acc_diff_ci95": [
+    0.21384297520661155,
+    0.2799586776859504
+   ],
+   "acc_boot_p": 0.0,
+   "f1_diff_ci95": [
+    0.1561823724177515,
+    0.21809989198249846
+   ],
+   "f1_boot_p": 0.0,
+   "mcnemar_p_holm": 2.6170056249567582e-42,
+   "acc_boot_p_holm": 0.0,
+   "f1_boot_p_holm": 0.0
+  },
+  {
+   "A": "TF-IDF",
+   "B": "majority",
+   "acc_A": 0.7840909090909091,
+   "acc_B": 0.756198347107438,
+   "f1_A": 0.4940929136012966,
+   "f1_B": 0.28705882352941176,
+   "acc_diff": 0.02789256198347101,
+   "f1_diff": 0.20703409007188484,
+   "mcnemar_A_right_B_wrong": 175,
+   "mcnemar_A_wrong_B_right": 148,
+   "mcnemar_p": 0.1478727818857872,
+   "acc_diff_ci95": [
+    -0.008264462809917328,
+    0.06404958677685957
+   ],
+   "acc_boot_p": 0.145,
+   "f1_diff_ci95": [
+    0.18371738780200617,
+    0.22934511097452626
+   ],
+   "f1_boot_p": 0.0,
+   "mcnemar_p_holm": 0.1478727818857872,
+   "acc_boot_p_holm": 0.145,
+   "f1_boot_p_holm": 0.0
+  },
+  {
+   "A": "v3",
+   "B": "nearest",
+   "acc_A": 0.6962809917355371,
+   "acc_B": 0.4834710743801653,
+   "f1_A": 0.448615166903902,
+   "f1_B": 0.43412225831452256,
+   "acc_diff": 0.21280991735537186,
+   "f1_diff": 0.01449290858937946,
+   "mcnemar_A_right_B_wrong": 244,
+   "mcnemar_A_wrong_B_right": 38,
+   "mcnemar_p": 5.497436224524927e-38,
+   "acc_diff_ci95": [
+    0.18285123966942152,
+    0.243801652892562
+   ],
+   "acc_boot_p": 0.0,
+   "f1_diff_ci95": [
+    -0.13528455517708057,
+    0.1320894878884038
+   ],
+   "f1_boot_p": 0.7524,
+   "mcnemar_p_holm": 2.1989744898099707e-37,
+   "acc_boot_p_holm": 0.0,
+   "f1_boot_p_holm": 0.7524
+  }
+ ],
+ "xfact": [
+  {
+   "A": "v3",
+   "B": "v2",
+   "acc_A": 0.38618925831202044,
+   "acc_B": 0.36828644501278773,
+   "f1_A": 0.33566397727575564,
+   "f1_B": 0.30310695310695307,
+   "acc_diff": 0.01790281329923271,
+   "f1_diff": 0.03255702416880257,
+   "mcnemar_A_right_B_wrong": 92,
+   "mcnemar_A_wrong_B_right": 85,
+   "mcnemar_p": 0.6521216446590037,
+   "acc_diff_ci95": [
+    -0.04859335038363172,
+    0.0843989769820972
+   ],
+   "acc_boot_p": 0.6392,
+   "f1_diff_ci95": [
+    -0.034415136999302445,
+    0.09903595028925534
+   ],
+   "f1_boot_p": 0.3444,
+   "mcnemar_p_holm": 0.6521216446590037,
+   "acc_boot_p_holm": 0.6392,
+   "f1_boot_p_holm": 0.3444
+  },
+  {
+   "A": "v3",
+   "B": "TF-IDF",
+   "acc_A": 0.38618925831202044,
+   "acc_B": 0.659846547314578,
+   "f1_A": 0.33566397727575564,
+   "f1_B": 0.48592286342700736,
+   "acc_diff": -0.2736572890025576,
+   "f1_diff": -0.1502588861512517,
+   "mcnemar_A_right_B_wrong": 32,
+   "mcnemar_A_wrong_B_right": 139,
+   "mcnemar_p": 4.234712747717792e-17,
+   "acc_diff_ci95": [
+    -0.33503836317135544,
+    -0.21483375959079282
+   ],
+   "acc_boot_p": 0.0,
+   "f1_diff_ci95": [
+    -0.20915663923692482,
+    -0.09207072614409113
+   ],
+   "f1_boot_p": 0.0,
+   "mcnemar_p_holm": 1.2704138243153376e-16,
+   "acc_boot_p_holm": 0.0,
+   "f1_boot_p_holm": 0.0
+  },
+  {
+   "A": "v3",
+   "B": "majority",
+   "acc_A": 0.38618925831202044,
+   "acc_B": 0.7084398976982097,
+   "f1_A": 0.33566397727575564,
+   "f1_B": 0.27644710578842313,
+   "acc_diff": -0.32225063938618925,
+   "f1_diff": 0.05921687148733251,
+   "mcnemar_A_right_B_wrong": 48,
+   "mcnemar_A_wrong_B_right": 174,
+   "mcnemar_p": 5.722999301609844e-18,
+   "acc_diff_ci95": [
+    -0.3887468030690537,
+    -0.2531969309462916
+   ],
+   "acc_boot_p": 0.0,
+   "f1_diff_ci95": [
+    0.009406995568051814,
+    0.10863595054502977
+   ],
+   "f1_boot_p": 0.019,
+   "mcnemar_p_holm": 2.2891997206439375e-17,
+   "acc_boot_p_holm": 0.0,
+   "f1_boot_p_holm": 0.038
+  },
+  {
+   "A": "TF-IDF",
+   "B": "majority",
+   "acc_A": 0.659846547314578,
+   "acc_B": 0.7084398976982097,
+   "f1_A": 0.48592286342700736,
+   "f1_B": 0.27644710578842313,
+   "acc_diff": -0.04859335038363166,
+   "f1_diff": 0.20947575763858423,
+   "mcnemar_A_right_B_wrong": 56,
+   "mcnemar_A_wrong_B_right": 75,
+   "mcnemar_p": 0.1154544882922597,
+   "acc_diff_ci95": [
+    -0.1048593350383632,
+    0.007672634271099765
+   ],
+   "acc_boot_p": 0.1022,
+   "f1_diff_ci95": [
+    0.15779124536631733,
+    0.26102892630211777
+   ],
+   "f1_boot_p": 0.0,
+   "mcnemar_p_holm": 0.2309089765845194,
+   "acc_boot_p_holm": 0.2044,
+   "f1_boot_p_holm": 0.0
+  }
+ ],
+ "check_values": {
+  "v1": {
+   "accuracy": 0.09297520661157024,
+   "macro_f1": 0.07899390838853633
+  },
+  "v2": {
+   "accuracy": 0.33884297520661155,
+   "macro_f1": 0.26630647090432347
+  },
+  "v3": {
+   "accuracy": 0.6962809917355371,
+   "macro_f1": 0.448615166903902
+  },
+  "TF-IDF": {
+   "accuracy": 0.7840909090909091,
+   "macro_f1": 0.4940929136012966
+  },
+  "majority": {
+   "accuracy": 0.756198347107438,
+   "macro_f1": 0.28705882352941176
+  },
+  "nearest": {
+   "accuracy": 0.4834710743801653,
+   "macro_f1": 0.43412225831452256
+  }
+ },
+ "check_values_xfact": {
+  "v2": {
+   "accuracy": 0.36828644501278773,
+   "macro_f1": 0.30310695310695307
+  },
+  "v3": {
+   "accuracy": 0.38618925831202044,
+   "macro_f1": 0.33566397727575564
+  },
+  "TF-IDF": {
+   "accuracy": 0.659846547314578,
+   "macro_f1": 0.48592286342700736
+  },
+  "majority": {
+   "accuracy": 0.7084398976982097,
+   "macro_f1": 0.27644710578842313
+  }
+ }
+}
